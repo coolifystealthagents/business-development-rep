@@ -1,3 +1,4 @@
+import { ConfirmedDirectory } from './services/confirmed-offerings';
 import { serviceEditorial } from './services/editorial';
 import './services/service-directory.css';
 import {HomeDepth,ServiceDirectoryDepth,ServiceDepth} from './depth-sections';
@@ -74,7 +75,7 @@ function ServiceDirectory() {
   </section>;
 }
 
-export function ServicesExperience(){return <Wrap className="nx-services"><PageHero title={d.serviceHeading} intro={d.intro} image="services" label={d.brand+' / Services'}/><ServiceDirectory/><ServiceDirectoryDepth/><Handoff/><Story/><FAQ/><Closing/></Wrap>}
+export function ServicesExperience(){return <Wrap className="nx-services"><PageHero title={d.serviceHeading} intro={d.intro} image="services" label={d.brand+' / Services'}/><ServiceDirectory/><ConfirmedDirectory /><ServiceDirectoryDepth/><Handoff/><Story/><FAQ/><Closing/></Wrap>}
 function List({items}:{items:string[]}){return <ul className="nx-list">{items.map((x,i)=><li key={i}>{x}</li>)}</ul>}
 export function ContactExperience({children}:{children:ReactNode}){return <Wrap className="nx-contact"><section className="nx-wrap nx-contact-grid"><aside><p className="nx-label">A free first conversation</p><h1>{d.contact}</h1><p>{d.intro}</p><div className="nx-contact-note"><h2>Start with the work.</h2><p>Tell us what takes time, where work gets stuck, and what useful support would look like.</p><ul><li>The responsibilities you want to delegate</li><li>Your systems and working hours</li><li>The person who will review the work</li></ul><strong>No complete job description needed.</strong></div></aside><div className="nx-form-panel" id="consultation-form"><h2>Book a free consultation</h2><p className="nx-form-intro">Share your details. After your request is accepted, choose a time to talk.</p>{children}<p className="nx-privacy">Your details are used to respond to your request. <a href="/privacy">Privacy Policy</a></p></div></section><Team/><Reviews/><Handoff/><FAQ/></Wrap>}
 export function AboutExperience(){return <Wrap className="nx-about"><PageHero title={d.storyHeading} intro={d.story} image="services" label={d.brand}/><Story/><Team/><Handoff/><Reviews/><Closing/></Wrap>}

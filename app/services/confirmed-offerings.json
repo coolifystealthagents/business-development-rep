@@ -1,0 +1,366 @@
+{
+  "channel-partner-recruitment": {
+    "title": "Channel Partner Recruitment Services",
+    "group": "partners",
+    "workflow": [
+      "Recruitment strategy and segmentation",
+      "Partner outreach and engagement",
+      "Recruitment reporting and ROI"
+    ],
+    "example": "A potential reseller has the right audience but an unclear territory. Add the evidence and send the open territory question to the channel owner before outreach.",
+    "deliverable": "A candidate shortlist with partner type, territory and qualification notes.",
+    "owner": "The partner owner decides eligibility, partner terms and commitments. Support coordinates approved follow-up and documentation.",
+    "photo": "/confirmed-services/channel-partner-recruitment.jpg",
+    "alt": "Finishing the last open item before leaving"
+  },
+  "partner-telesales-support": {
+    "title": "Channel Partner Telesales Support",
+    "group": "partners",
+    "workflow": [
+      "Telesales scope and call objectives",
+      "Partner pipeline follow-up",
+      "Reporting and analysis"
+    ],
+    "example": "A reseller asks for a discount outside the playbook. Log the call, preserve its context and return the request to the authorized partner manager.",
+    "deliverable": "A partner follow-up log with agreed next step and owner.",
+    "owner": "The partner owner decides eligibility, partner terms and commitments. Support coordinates approved follow-up and documentation.",
+    "photo": "/confirmed-services/partner-telesales-support.jpg",
+    "alt": "Preparing an item for handoff"
+  },
+  "email-deliverability-management": {
+    "title": "Sending Domain Setup and Deliverability Management",
+    "group": "outreach",
+    "workflow": [
+      "Branded sending domain setup",
+      "Main-domain protection",
+      "Weekly deliverability review"
+    ],
+    "example": "A campaign shows increased bounces after an import. Compare the affected source segment and suppressed addresses before handing off a sending review.",
+    "deliverable": "A sender health and bounce exception report with source references.",
+    "owner": "The sales owner approves messaging, contact policy and commitments. The team records opt-outs and routes exceptions under the agreed procedure.",
+    "photo": "/confirmed-services/email-deliverability-management.jpg",
+    "alt": "Following up on one missing piece"
+  },
+  "b2b-appointment-setting-services": {
+    "title": "Outsourced B2B Appointment Setting Services",
+    "group": "outreach",
+    "workflow": [
+      "Who We Call & Target Roles",
+      "Appointment Qualification Criteria",
+      "Appointment Handoff to Your Sales Team"
+    ],
+    "example": "A qualified contact agrees to meet but has a colleague who owns the use case. Book the agreed time and include both participants’ roles and the open question in the meeting note.",
+    "deliverable": "An appointment record with qualification fields and handoff notes.",
+    "owner": "The sales owner approves messaging, contact policy and commitments. The team records opt-outs and routes exceptions under the agreed procedure.",
+    "photo": "/confirmed-services/b2b-appointment-setting-services.jpg",
+    "alt": "An informal walk-through in the working space"
+  },
+  "warm-transfer-calls": {
+    "title": "Warm Transfer Lead Handoff Services",
+    "group": "outreach",
+    "workflow": [
+      "Qualification call script",
+      "Warm-transfer workflow",
+      "Rep readiness and handoff rules"
+    ],
+    "example": "A prospect is ready to speak with sales, but the assigned rep is unavailable. Record the warm-transfer attempt and send a confirmed callback window to the backup owner.",
+    "deliverable": "A transfer record with caller context, acceptance status and next action.",
+    "owner": "The sales owner approves messaging, contact policy and commitments. The team records opt-outs and routes exceptions under the agreed procedure.",
+    "photo": "/confirmed-services/warm-transfer-calls.jpg",
+    "alt": "The person responsible taking a call"
+  },
+  "b2b-contact-list-building": {
+    "title": "List Building Services",
+    "group": "research",
+    "workflow": [
+      "Ideal Customer Profile definition",
+      "Contact and company list research process",
+      "Use cases for email, direct mail and telemarketing"
+    ],
+    "example": "A target account has two branches and several similar names. Confirm the relevant entity and attach a permitted source before suggesting the contact.",
+    "deliverable": "A company and contact list with verified fields, sources and unresolved matches.",
+    "owner": "The growth lead approves segmentation, source criteria and targeting decisions. Staff collect permitted evidence and flag unsupported assumptions.",
+    "photo": "/confirmed-services/b2b-contact-list-building.jpg",
+    "alt": "Someone retrieving an item from its normal storage"
+  },
+  "cold-calling-script-development": {
+    "title": "Custom Cold Calling Script and Strategy Development",
+    "group": "outreach",
+    "workflow": [
+      "Discovery and collaboration with your team",
+      "Value proposition and messaging",
+      "Script testing and optimization"
+    ],
+    "example": "A standard opening prompts repeated confusion about the audience. Capture representative objections and draft an alternate opening for the sales lead’s approval.",
+    "deliverable": "A draft script with approval notes, objection responses and escalation points.",
+    "owner": "The sales owner approves messaging, contact policy and commitments. The team records opt-outs and routes exceptions under the agreed procedure.",
+    "photo": "/confirmed-services/cold-calling-script-development.jpg",
+    "alt": "A check before sending something out"
+  },
+  "outsourced-channel-partner-onboarding-support-services": {
+    "title": "Outsourced Channel Partner Onboarding Support Services",
+    "group": "partners",
+    "workflow": [
+      "Partner recruitment and outreach support",
+      "Onboarding workflow and CRM record setup",
+      "Ongoing partner activation and follow-up coordination"
+    ],
+    "example": "A partner has completed training but lacks the current brand kit. Record the missing item, owner and launch blocker in the onboarding tracker.",
+    "deliverable": "A partner onboarding checklist with approvals, materials and outstanding tasks.",
+    "owner": "The partner owner decides eligibility, partner terms and commitments. Support coordinates approved follow-up and documentation.",
+    "photo": "/confirmed-services/outsourced-channel-partner-onboarding-support-services.jpg",
+    "alt": "Sorting completed and outstanding work"
+  },
+  "outsourced-sdr-services": {
+    "title": "Outsourced SDR Team Services",
+    "group": "outreach",
+    "workflow": [
+      "Dedicated Account Strategist",
+      "Rapid Onboarding and Ramp-Up",
+      "Strategy Feedback and Refinement Cycle"
+    ],
+    "example": "A new sequence produces conversations with the wrong buying role. Record the mismatch and send the actual call notes to the owner who can adjust targeting.",
+    "deliverable": "A campaign worklist and handoff records tied to agreed qualification criteria.",
+    "owner": "The sales owner approves messaging, contact policy and commitments. The team records opt-outs and routes exceptions under the agreed procedure.",
+    "photo": "/confirmed-services/outsourced-sdr-services.jpg",
+    "alt": "Receiving the first work item of a shift"
+  },
+  "sales-virtual-assistant": {
+    "title": "Sales Virtual Assistant Staffing (Latin America)",
+    "group": "enablement",
+    "workflow": [
+      "Role scope and weekly task mix",
+      "All-in hourly rate and 12-month budget",
+      "Recruiter screening, skills and live interview process"
+    ],
+    "example": "A prospect appears twice in CRM with two owners. Prepare a comparison against approved identifiers and route the merge decision to the data owner.",
+    "deliverable": "A daily sales support brief with activity, exceptions and review items.",
+    "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
+    "photo": "/confirmed-services/sales-virtual-assistant.jpg",
+    "alt": "An anonymous workstation between appointments"
+  },
+  "inbound-lead-management-services": {
+    "title": "Inbound Lead Handling and Qualification Support",
+    "group": "outreach",
+    "workflow": [
+      "Inbound Lead Intake and Response",
+      "Qualification Criteria and Scoring",
+      "CRM Logging and Sales Handoff"
+    ],
+    "example": "An inquiry comes in without a company domain or timeline. Capture the missing fields and route the lead with a note that qualification is incomplete.",
+    "deliverable": "An inbound lead log with source, qualification status, owner and response deadline.",
+    "owner": "The sales owner approves messaging, contact policy and commitments. The team records opt-outs and routes exceptions under the agreed procedure.",
+    "photo": "/confirmed-services/inbound-lead-management-services.jpg",
+    "alt": "Checking a discrepancy against a second source"
+  },
+  "competitive-pricing-analysis": {
+    "title": "Competitive Pricing Analysis Support for B2B Sales Teams",
+    "group": "research",
+    "workflow": [
+      "What the Competitor Pricing Benchmark Covers",
+      "How Pricing Data Is Gathered and Verified",
+      "How Findings Feed Sales Conversations and Lead Handoffs"
+    ],
+    "example": "Two public competitor offers describe different billing periods. Record the published terms and date instead of treating the amounts as directly comparable.",
+    "deliverable": "A sourced pricing comparison with currency, billing unit and unknowns.",
+    "owner": "The growth lead approves segmentation, source criteria and targeting decisions. Staff collect permitted evidence and flag unsupported assumptions.",
+    "photo": "/confirmed-services/competitive-pricing-analysis.jpg",
+    "alt": "A practical bottleneck being resolved"
+  },
+  "abm-content-creation": {
+    "title": "Personalized Account-Based Content Creation",
+    "group": "enablement",
+    "workflow": [
+      "Content Strategy for Target Accounts",
+      "Personalized Resource Development",
+      "Value Proposition Messaging"
+    ],
+    "example": "A draft account email references news about the parent company rather than the intended subsidiary. Update the brief with the correct source and ask the account owner to check the angle.",
+    "deliverable": "An account brief with approved messaging angles, source links and review notes.",
+    "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
+    "photo": "/confirmed-services/abm-content-creation.jpg",
+    "alt": "A detail of the actual tools in use"
+  },
+  "target-account-identification": {
+    "title": "Ideal Customer Profile and Target Account Segmentation",
+    "group": "research",
+    "workflow": [
+      "Ideal Customer Profile Definition",
+      "Target Account Selection Criteria",
+      "Buyer Persona and Segment Development"
+    ],
+    "example": "A record fits the industry and size requirements but is in a region outside the agreed territory. Flag the difference and send it for segmentation review.",
+    "deliverable": "A target account list with fit criteria, exclusions and dated source evidence.",
+    "owner": "The growth lead approves segmentation, source criteria and targeting decisions. Staff collect permitted evidence and flag unsupported assumptions.",
+    "photo": "/confirmed-services/target-account-identification.jpg",
+    "alt": "Preparing the next day’s materials"
+  },
+  "account-engagement-monitoring": {
+    "title": "Account Engagement and Opportunity Monitoring",
+    "group": "research",
+    "workflow": [
+      "Engagement Tracking Methodology",
+      "New Opportunity Identification",
+      "Deal Support and Closing Collaboration"
+    ],
+    "example": "A second person from an account attends a webinar. Record the signal with its source, while leaving any change to the opportunity stage with the seller.",
+    "deliverable": "An engagement watchlist with signal date, account and recommended reviewer.",
+    "owner": "The growth lead approves segmentation, source criteria and targeting decisions. Staff collect permitted evidence and flag unsupported assumptions.",
+    "photo": "/confirmed-services/account-engagement-monitoring.jpg",
+    "alt": "A colleague explaining one small detail"
+  },
+  "real-time-lead-alerts": {
+    "title": "Real-Time Qualified Lead Notification",
+    "group": "enablement",
+    "workflow": [
+      "Notification channels and timing",
+      "Lead detail summary format",
+      "Rep action steps"
+    ],
+    "example": "An inbound alert lacks a functioning account-owner match. Log the fallback destination and preserve the original lead data for routing review.",
+    "deliverable": "A lead-alert template and test log with routing and retry exceptions.",
+    "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
+    "photo": "/confirmed-services/real-time-lead-alerts.jpg",
+    "alt": "A field note or paper worklist being updated"
+  },
+  "outsourced-lead-handoff-process-documentation-services": {
+    "title": "Lead Handoff Process Documentation for BDRs and Account Executives",
+    "group": "enablement",
+    "workflow": [
+      "Field-by-Field Handoff Template",
+      "Ownership and Follow-Up Rules",
+      "Handoff Quality Checklist"
+    ],
+    "example": "Two reps receive the same referral without a clear owner. Document the approved routing rule and give the process owner both records before revising the handoff instructions.",
+    "deliverable": "A versioned handoff checklist with required fields and owner rules.",
+    "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
+    "photo": "/confirmed-services/outsourced-lead-handoff-process-documentation-services.jpg",
+    "alt": "Looking up a reference before making a decision"
+  },
+  "channel-marketing-support": {
+    "title": "Partner Marketing and Content Creation",
+    "group": "partners",
+    "workflow": [
+      "Partner marketing campaigns",
+      "Content creation and campaign support",
+      "Sales enablement materials"
+    ],
+    "example": "A partner campaign uses an old logo file. Replace it only after the channel owner confirms the current asset and record which partner versions were distributed.",
+    "deliverable": "A co-marketing brief with approved assets, dates and partner owners.",
+    "owner": "The partner owner decides eligibility, partner terms and commitments. Support coordinates approved follow-up and documentation.",
+    "photo": "/confirmed-services/channel-marketing-support.jpg",
+    "alt": "One person reviewing a routine correction"
+  },
+  "inbound-call-answering": {
+    "title": "Inbound Sales Call Answering",
+    "group": "outreach",
+    "workflow": [
+      "Call coverage hours and bilingual support",
+      "Call handling and routing scripts",
+      "Lead capture and CRM logging"
+    ],
+    "example": "A caller asks for a proposal but does not provide a preferred contact method. Record the request and route the intake note with that field marked as open.",
+    "deliverable": "A call log with prospect context, next owner and handoff status.",
+    "owner": "The sales owner approves messaging, contact policy and commitments. The team records opt-outs and routes exceptions under the agreed procedure.",
+    "photo": "/confirmed-services/inbound-call-answering.jpg",
+    "alt": "A brief question between two colleagues"
+  },
+  "sales-enablement-strategy-consulting": {
+    "title": "Sales Enablement Strategy and Playbook Planning",
+    "group": "enablement",
+    "workflow": [
+      "Current Process and Handoff Review",
+      "Playbook and Outreach Sequence Design",
+      "Rollout and Adoption Plan"
+    ],
+    "example": "A sales stage calls for a demo before a discovery note is complete. Trace the current handoff and present a draft checklist for the enablement owner’s review.",
+    "deliverable": "A proposed enablement roadmap with handoff criteria and reviewer decisions.",
+    "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
+    "photo": "/confirmed-services/sales-enablement-strategy-consulting.jpg",
+    "alt": "A quiet moment immediately after the task"
+  },
+  "outsourced-sales-event-planning-and-follow-up-services": {
+    "title": "Event Meeting Booking and Post-Event Follow-Up Support for B2B Sales Teams",
+    "group": "partners",
+    "workflow": [
+      "Pre-Event Attendee Research and Meeting Booking",
+      "On-Site Run Sheet and Lead Capture Coordination",
+      "Post-Event Follow-Up and CRM Handoff"
+    ],
+    "example": "Two contacts from the same account request meetings at overlapping times. Check the event calendar and send the conflict to the account owner with the attendee details.",
+    "deliverable": "An event run sheet, meeting schedule and post-event follow-up tracker.",
+    "owner": "The partner owner decides eligibility, partner terms and commitments. Support coordinates approved follow-up and documentation.",
+    "photo": "/refresh-20261113/home.webp",
+    "alt": "Business development team reviewing market and sales records"
+  },
+  "effective-sales-briefs-creation": {
+    "title": "Pre-Meeting Sales Briefs for Business Development Reps",
+    "group": "enablement",
+    "workflow": [
+      "Brief Contents: account snapshot, key contacts and roles, recent trigger events, relevant partnership or market context, suggested opening angles",
+      "Research Process: sources consulted, how findings are verified, what is labeled as assumption versus confirmed fact",
+      "Delivery and Format: one-page layout, turnaround time, rep feedback loop, revision requests"
+    ],
+    "example": "The account notes contain an unverified budget range. Keep the number flagged as unconfirmed and add a question the seller can ask during discovery.",
+    "deliverable": "A one-page brief with source context, questions and known uncertainties.",
+    "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
+    "photo": "/refresh-20261113/services.webp",
+    "alt": "Business development team reviewing market and sales records"
+  },
+  "icp-matched-prospect-list-building": {
+    "title": "Engineered Target Account and Contact Lists",
+    "group": "research",
+    "workflow": [
+      "ICP and qualification-criteria matching",
+      "Contact verification with LinkedIn profile and direct dial",
+      "Cycle-by-cycle list refresh with new accounts and updated contacts"
+    ],
+    "example": "A company fits the ICP but the buyer role shown in a directory has changed. Keep the dated evidence and route the contact for verification before approval.",
+    "deliverable": "An ICP-matched prospect list with match reasons and contact verification status.",
+    "owner": "The growth lead approves segmentation, source criteria and targeting decisions. Staff collect permitted evidence and flag unsupported assumptions.",
+    "photo": "/refresh-20261113/research.webp",
+    "alt": "Business development team reviewing market and sales records"
+  },
+  "lead-scoring": {
+    "title": "Lead Health and Fit Assessment",
+    "group": "enablement",
+    "workflow": [
+      "Fit criteria definition",
+      "Likelihood-to-close grading",
+      "Lead classification tiers"
+    ],
+    "example": "A lead scores well for firmographic fit but has no direct buying signal. Keep the factors separate and show the seller why the score was assigned.",
+    "deliverable": "A scorecard with approved definitions, contributing factors and review overrides.",
+    "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
+    "photo": "/images/services-business-development-team.png",
+    "alt": "Business development team reviewing market and sales records"
+  },
+  "direct-mail-contact-lists": {
+    "title": "Direct Mail List Building",
+    "group": "research",
+    "workflow": [
+      "Direct mail audience definition",
+      "Company and contact sourcing",
+      "List delivery format"
+    ],
+    "example": "A recipient address points to a former office. Preserve the verification source and remove the unresolved entry from the mailing-ready segment.",
+    "deliverable": "An approved mailing list segment with address checks and exclusion reasons.",
+    "owner": "The growth lead approves segmentation, source criteria and targeting decisions. Staff collect permitted evidence and flag unsupported assumptions.",
+    "photo": "/images/blog-outreach-planning-hero.png",
+    "alt": "Business development team reviewing market and sales records"
+  },
+  "sales-call-transcription-services": {
+    "title": "Sales Call Recording Transcription and Objection Tagging Support",
+    "group": "enablement",
+    "workflow": [
+      "Transcript preparation and call tagging workflow",
+      "Objection, next-step and qualification-signal summaries",
+      "Lead handoff notes and CRM opportunity updates"
+    ],
+    "example": "A recording has an unclear objection near the end. Mark the timestamp and write what can be verified without completing the speaker’s wording.",
+    "deliverable": "A call summary with tagged objections, decision owners and agreed next steps.",
+    "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
+    "photo": "/images/research-pipeline-analysis-hero.png",
+    "alt": "Business development team reviewing market and sales records"
+  }
+}
