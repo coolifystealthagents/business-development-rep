@@ -1,0 +1,16 @@
+.service-stage-directory { margin-block: clamp(2.5rem, 6vw, 6rem); }
+.service-stage-directory > h2 { font-size: clamp(2rem, 4.5vw, 4.1rem); line-height: 1.08; }
+.service-stage-directory nav, .service-reading-nav { display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; padding-block: .7rem; }
+.service-stage-directory nav a, .service-reading-nav a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+.service-stage { padding-block: clamp(1.2rem, 4vw, 3rem); border-top: 1px solid currentColor; scroll-margin-top: 1.2rem; }
+.service-stage > h3 { margin: 0 0 1rem; font-size: clamp(1.4rem, 2.4vw, 2.3rem); }
+.service-stage .nx-service-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.service-stage .nx-card-copy h3 { font-size: clamp(1.1rem, 2vw, 1.55rem); }
+.service-review-handoff { padding-block: clamp(1.5rem, 5vw, 4rem); border-block: 1px solid currentColor; }
+.service-review-handoff p { max-width: 66ch; line-height: 1.65; }
+#service-questions h2 { text-align: center; }
+#service-questions details { max-width: 50rem; margin-inline: auto; }
+
+.signal-directory .service-stage .nx-card-image { aspect-ratio: 16 / 9; }
+.signal-directory .service-stage { display: grid; grid-template-columns: minmax(11rem, 1fr) minmax(0, 4fr); gap: clamp(1rem, 3vw, 2.5rem); }
+@media (max-width: 760px) { .signal-directory .service-stage { display: block; } }
