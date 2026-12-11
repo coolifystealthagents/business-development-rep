@@ -781,7 +781,8 @@
           "question": "Who approves external messaging or a commitment?",
           "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
         }
-      ]
+      ],
+      "heading": "Lead Handoff Documentation"
     }
   },
   "channel-marketing-support": {
@@ -965,7 +966,8 @@
           "question": "Who approves external messaging or a commitment?",
           "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
         }
-      ]
+      ],
+      "heading": "Sales Event Booking and Follow-Up"
     }
   },
   "effective-sales-briefs-creation": {
@@ -1198,7 +1200,8 @@
           "question": "Who approves external messaging or a commitment?",
           "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
         }
-      ]
+      ],
+      "heading": "Sales Call Transcription and Objection Tagging"
     }
   }
 }
