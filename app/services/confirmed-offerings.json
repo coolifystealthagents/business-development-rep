@@ -11,7 +11,39 @@
     "deliverable": "A candidate shortlist with partner type, territory and qualification notes.",
     "owner": "The partner owner decides eligibility, partner terms and commitments. Support coordinates approved follow-up and documentation.",
     "photo": "/confirmed-services/channel-partner-recruitment.jpg",
-    "alt": "Finishing the last open item before leaving"
+    "alt": "Finishing the last open item before leaving",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Define desired partner types, geographic coverage, conflicts and sales capabilities. Compare candidate evidence against criteria before assigning outreach.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Record the partner, territory and end-account ownership where relevant. Channel conflicts should go to the owner together with the evidence used to identify them."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Deliver a ranked shortlist with coverage, fit evidence, outreach status and unresolved conflicts.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A reseller covers the right accounts but already represents a competing offer. Record the conflict and request a channel-owner decision before advancing the candidate.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "partner-telesales-support": {
     "title": "Channel Partner Telesales Support",
@@ -25,7 +57,39 @@
     "deliverable": "A partner follow-up log with agreed next step and owner.",
     "owner": "The partner owner decides eligibility, partner terms and commitments. Support coordinates approved follow-up and documentation.",
     "photo": "/confirmed-services/partner-telesales-support.jpg",
-    "alt": "Preparing an item for handoff"
+    "alt": "Preparing an item for handoff",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Confirm which partner offers and prospect segments are eligible, then document approved language, handoff destinations and call outcome codes.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Record the partner, territory and end-account ownership where relevant. Channel conflicts should go to the owner together with the evidence used to identify them."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Return partner-tagged call results and follow-ups with the right territory, offer context and owner.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A prospect asks which terms apply through a particular reseller. Capture the question and route it through the partner owner before confirming any commitment.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "email-deliverability-management": {
     "title": "Sending Domain Setup and Deliverability Management",
@@ -39,7 +103,39 @@
     "deliverable": "A sender health and bounce exception report with source references.",
     "owner": "The sales owner approves messaging, contact policy and commitments. The team records opt-outs and routes exceptions under the agreed procedure.",
     "photo": "/confirmed-services/email-deliverability-management.jpg",
-    "alt": "Following up on one missing piece"
+    "alt": "Following up on one missing piece",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Gather authorized sending domains, campaign history and message-level bounce and complaint categories. Ask the sender owner for approved access and thresholds.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Plan contact eligibility and disposition handling before running outreach. Keep opt-outs, wrong-number outcomes and callback commitments distinct so follow-up follows the approved rules."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Report delivery trends by permissioned sender and segment, with tested corrections, open risks and rollout approval.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "An increase in rejections appears after a new segment is introduced. Separate campaign and domain effects and return the evidence for the owner's decision.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "b2b-appointment-setting-services": {
     "title": "Outsourced B2B Appointment Setting Services",
@@ -53,7 +149,39 @@
     "deliverable": "An appointment record with qualification fields and handoff notes.",
     "owner": "The sales owner approves messaging, contact policy and commitments. The team records opt-outs and routes exceptions under the agreed procedure.",
     "photo": "/confirmed-services/b2b-appointment-setting-services.jpg",
-    "alt": "An informal walk-through in the working space"
+    "alt": "An informal walk-through in the working space",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Define accepted prospect roles, qualification evidence, host availability and time-zone rules before booking. Keep the original outreach context with every meeting.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Plan contact eligibility and disposition handling before running outreach. Keep opt-outs, wrong-number outcomes and callback commitments distinct so follow-up follows the approved rules."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Deliver accepted bookings with the stated need, attendees, timing and any unanswered qualification questions.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A prospect accepts but asks to include procurement and switch times. Confirm availability and required attendee details before sending the revised invitation.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "warm-transfer-calls": {
     "title": "Warm Transfer Lead Handoff Services",
@@ -67,7 +195,39 @@
     "deliverable": "A transfer record with caller context, acceptance status and next action.",
     "owner": "The sales owner approves messaging, contact policy and commitments. The team records opt-outs and routes exceptions under the agreed procedure.",
     "photo": "/confirmed-services/warm-transfer-calls.jpg",
-    "alt": "The person responsible taking a call"
+    "alt": "The person responsible taking a call",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Specify which live calls qualify, the receiving team's availability and what context must be shared before transfer. Define the fallback when nobody is ready.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Plan contact eligibility and disposition handling before running outreach. Keep opt-outs, wrong-number outcomes and callback commitments distinct so follow-up follows the approved rules."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Record consent, transfer destination, transfer result and the responsible fallback owner.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A caller agrees to speak with sales while the designated rep is unavailable. Confirm the approved callback arrangement and retain the reason and context.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "b2b-contact-list-building": {
     "title": "List Building Services",
@@ -81,7 +241,39 @@
     "deliverable": "A company and contact list with verified fields, sources and unresolved matches.",
     "owner": "The growth lead approves segmentation, source criteria and targeting decisions. Staff collect permitted evidence and flag unsupported assumptions.",
     "photo": "/confirmed-services/b2b-contact-list-building.jpg",
-    "alt": "Someone retrieving an item from its normal storage"
+    "alt": "Someone retrieving an item from its normal storage",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Use target accounts, title criteria, territories and suppression rules to define which contacts can enter the list. Capture a source and verification date for each.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Date evidence and keep first-party confirmation separate from third-party descriptions. Mark unknowns so the growth team can decide whether to fill the gap or exclude the record."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Give the campaign owner consistent fields, fit evidence, exclusions and candidate duplicates.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "Two directory records conflict over a prospect's current employer. Mark the person for review and exclude the uncertain record from a send-ready export.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "cold-calling-script-development": {
     "title": "Custom Cold Calling Script and Strategy Development",
@@ -95,7 +287,39 @@
     "deliverable": "A draft script with approval notes, objection responses and escalation points.",
     "owner": "The sales owner approves messaging, contact policy and commitments. The team records opt-outs and routes exceptions under the agreed procedure.",
     "photo": "/confirmed-services/cold-calling-script-development.jpg",
-    "alt": "A check before sending something out"
+    "alt": "A check before sending something out",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Gather account personas, approved differentiators, common objections and when to redirect questions to sales. Draft opener, discovery prompts and approved closes separately.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Plan contact eligibility and disposition handling before running outreach. Keep opt-outs, wrong-number outcomes and callback commitments distinct so follow-up follows the approved rules."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Provide a versioned script with branches, evidence behind factual claims and notes from a practice call.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A test caller gets a contract question the script cannot support. Add a clear transfer line and review it with the account owner before release.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "outsourced-channel-partner-onboarding-support-services": {
     "title": "Outsourced Channel Partner Onboarding Support Services",
@@ -109,7 +333,39 @@
     "deliverable": "A partner onboarding checklist with approvals, materials and outstanding tasks.",
     "owner": "The partner owner decides eligibility, partner terms and commitments. Support coordinates approved follow-up and documentation.",
     "photo": "/confirmed-services/outsourced-channel-partner-onboarding-support-services.jpg",
-    "alt": "Sorting completed and outstanding work"
+    "alt": "Sorting completed and outstanding work",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Map agreement status, contacts, portal access, training and launch milestones. Identify who verifies each prerequisite and what must be approved before access.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Record the partner, territory and end-account ownership where relevant. Channel conflicts should go to the owner together with the evidence used to identify them."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Return a partner readiness checklist, remaining dependencies and dated acceptance from each owner.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A partner asks for campaign materials before the agreement is complete. Prepare the versioned materials and leave release pending with the channel owner.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "outsourced-sdr-services": {
     "title": "Outsourced SDR Team Services",
@@ -123,7 +379,39 @@
     "deliverable": "A campaign worklist and handoff records tied to agreed qualification criteria.",
     "owner": "The sales owner approves messaging, contact policy and commitments. The team records opt-outs and routes exceptions under the agreed procedure.",
     "photo": "/confirmed-services/outsourced-sdr-services.jpg",
-    "alt": "Receiving the first work item of a shift"
+    "alt": "Receiving the first work item of a shift",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Agree on the accounts, qualification rules, sequence authorization and required CRM handoff fields. Distinguish interest from a sales-accepted opportunity.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Plan contact eligibility and disposition handling before running outreach. Keep opt-outs, wrong-number outcomes and callback commitments distinct so follow-up follows the approved rules."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Deliver disposition history, approved follow-up date and a usable sales brief for each qualified handoff.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A respondent is interested but owns a different region than the one being targeted. Record the evidence and ask the routing owner where the lead belongs.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "sales-virtual-assistant": {
     "title": "Sales Virtual Assistant Staffing (Latin America)",
@@ -137,7 +425,39 @@
     "deliverable": "A daily sales support brief with activity, exceptions and review items.",
     "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
     "photo": "/confirmed-services/sales-virtual-assistant.jpg",
-    "alt": "An anonymous workstation between appointments"
+    "alt": "An anonymous workstation between appointments",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Choose the CRM queues, calendar windows and recurring data or research tasks the sales owner wants supported. List communications that require approval.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Record which audience and stage the deliverable supports. A versioned brief or playbook should identify the evidence behind its guidance and who can accept a revision."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Return updated CRM tasks and appointments with source context and open requests for the sales owner.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A rep has conflicting notes for a follow-up and no confirmed next date. Preserve both records and ask the opportunity owner before sending anything.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "inbound-lead-management-services": {
     "title": "Inbound Lead Handling and Qualification Support",
@@ -151,7 +471,39 @@
     "deliverable": "An inbound lead log with source, qualification status, owner and response deadline.",
     "owner": "The sales owner approves messaging, contact policy and commitments. The team records opt-outs and routes exceptions under the agreed procedure.",
     "photo": "/confirmed-services/inbound-lead-management-services.jpg",
-    "alt": "Checking a discrepancy against a second source"
+    "alt": "Checking a discrepancy against a second source",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Define form, inbox and routing inputs, duplicate handling, territory mapping and handoff deadlines. Flag missing details without losing the first inbound timestamp.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Plan contact eligibility and disposition handling before running outreach. Keep opt-outs, wrong-number outcomes and callback commitments distinct so follow-up follows the approved rules."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Return the routed lead, response or pending contact status, and a timestamped source record.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A demo request matches an open opportunity but lists a new contact. Alert the account owner and keep the form evidence linked to the right account.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "competitive-pricing-analysis": {
     "title": "Competitive Pricing Analysis Support for B2B Sales Teams",
@@ -165,7 +517,39 @@
     "deliverable": "A sourced pricing comparison with currency, billing unit and unknowns.",
     "owner": "The growth lead approves segmentation, source criteria and targeting decisions. Staff collect permitted evidence and flag unsupported assumptions.",
     "photo": "/confirmed-services/competitive-pricing-analysis.jpg",
-    "alt": "A practical bottleneck being resolved"
+    "alt": "A practical bottleneck being resolved",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Define comparable plans, markets, purchase units, billing periods and source dates. Keep quoted or gated rates identified separately from public list prices.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Date evidence and keep first-party confirmation separate from third-party descriptions. Mark unknowns so the growth team can decide whether to fill the gap or exclude the record."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Deliver a source-backed comparison with assumptions, currency, limits and unknowns for pricing review.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "Two providers market a monthly price, but one requires an annual commitment. Record both terms so the pricing owner can compare on a consistent basis.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "abm-content-creation": {
     "title": "Personalized Account-Based Content Creation",
@@ -179,7 +563,39 @@
     "deliverable": "An account brief with approved messaging angles, source links and review notes.",
     "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
     "photo": "/confirmed-services/abm-content-creation.jpg",
-    "alt": "A detail of the actual tools in use"
+    "alt": "A detail of the actual tools in use",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Collect account priorities, buyer roles, approved service claims and cited research. Define the intended use of each asset by channel and buying stage.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Record which audience and stage the deliverable supports. A versioned brief or playbook should identify the evidence behind its guidance and who can accept a revision."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Return versioned assets with source links, review owner and approval status for each account.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A reference to a prospect's growth plan is only supported by an old interview. Use the dated source as context and ask the owner before making it a current claim.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "target-account-identification": {
     "title": "Ideal Customer Profile and Target Account Segmentation",
@@ -193,7 +609,39 @@
     "deliverable": "A target account list with fit criteria, exclusions and dated source evidence.",
     "owner": "The growth lead approves segmentation, source criteria and targeting decisions. Staff collect permitted evidence and flag unsupported assumptions.",
     "photo": "/confirmed-services/target-account-identification.jpg",
-    "alt": "Preparing the next day’s materials"
+    "alt": "Preparing the next day’s materials",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Set the attributes that qualify an account, exclusions and usable sources. Apply the criteria at the company level before asking for individual contacts.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Date evidence and keep first-party confirmation separate from third-party descriptions. Mark unknowns so the growth team can decide whether to fill the gap or exclude the record."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Return account identifiers, fit evidence, scope qualifiers and reasons for exclusions.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A company meets size requirements as a group but the buying unit is a smaller subsidiary. Document the relationship and route fit for review.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "account-engagement-monitoring": {
     "title": "Account Engagement and Opportunity Monitoring",
@@ -207,7 +655,39 @@
     "deliverable": "An engagement watchlist with signal date, account and recommended reviewer.",
     "owner": "The growth lead approves segmentation, source criteria and targeting decisions. Staff collect permitted evidence and flag unsupported assumptions.",
     "photo": "/confirmed-services/account-engagement-monitoring.jpg",
-    "alt": "A colleague explaining one small detail"
+    "alt": "A colleague explaining one small detail",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Choose approved account-level engagement sources and record dates, channel, identity confidence and owner. Distinguish customer activity from unverified anonymous visits.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Date evidence and keep first-party confirmation separate from third-party descriptions. Mark unknowns so the growth team can decide whether to fill the gap or exclude the record."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Provide a dated activity view with source and interpretation separated. Assign useful follow-ups with ownership.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "Several people from a company interact with a campaign but the account association is uncertain. Mark it as an apparent signal and ask the account lead to review.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "real-time-lead-alerts": {
     "title": "Real-Time Qualified Lead Notification",
@@ -270,7 +750,39 @@
     "deliverable": "A versioned handoff checklist with required fields and owner rules.",
     "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
     "photo": "/confirmed-services/outsourced-lead-handoff-process-documentation-services.jpg",
-    "alt": "Looking up a reference before making a decision"
+    "alt": "Looking up a reference before making a decision",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Observe a routine and an exception handoff and list lead fields, routing rules, acceptance checks and response owners. Document alternate paths explicitly.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Record which audience and stage the deliverable supports. A versioned brief or playbook should identify the evidence behind its guidance and who can accept a revision."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Return a versioned routing map, entry examples and a checklist for CRM and sales review.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A submitted lead has a past customer record and two possible territories. Capture who determines ownership and how the lead stays visible until accepted.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "channel-marketing-support": {
     "title": "Partner Marketing and Content Creation",
@@ -284,7 +796,39 @@
     "deliverable": "A co-marketing brief with approved assets, dates and partner owners.",
     "owner": "The partner owner decides eligibility, partner terms and commitments. Support coordinates approved follow-up and documentation.",
     "photo": "/confirmed-services/channel-marketing-support.jpg",
-    "alt": "One person reviewing a routine correction"
+    "alt": "One person reviewing a routine correction",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Gather partner campaign terms, approved messages, assets, calendar dates and lead-routing rules. Record who signs off on each version and publication.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Record the partner, territory and end-account ownership where relevant. Channel conflicts should go to the owner together with the evidence used to identify them."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Deliver an asset and launch tracker with approvals, partner references and follow-up responsibilities.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A partner wants to change an offer in a joint campaign. Keep the draft separate while the commercial owner confirms the applicable terms.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "inbound-call-answering": {
     "title": "Inbound Sales Call Answering",
@@ -298,7 +842,39 @@
     "deliverable": "A call log with prospect context, next owner and handoff status.",
     "owner": "The sales owner approves messaging, contact policy and commitments. The team records opt-outs and routes exceptions under the agreed procedure.",
     "photo": "/confirmed-services/inbound-call-answering.jpg",
-    "alt": "A brief question between two colleagues"
+    "alt": "A brief question between two colleagues",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Define hours, buyer and customer call categories, approved responses, screening fields and the owner of unanswered questions.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Plan contact eligibility and disposition handling before running outreach. Keep opt-outs, wrong-number outcomes and callback commitments distinct so follow-up follows the approved rules."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Give the recipient a useful summary, callback information and agreed disposition without committing to an unverified outcome.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A caller requests a salesperson but has an unresolved support case. Keep both reasons visible and route each to its responsible team.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "sales-enablement-strategy-consulting": {
     "title": "Sales Enablement Strategy and Playbook Planning",
@@ -312,7 +888,39 @@
     "deliverable": "A proposed enablement roadmap with handoff criteria and reviewer decisions.",
     "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
     "photo": "/confirmed-services/sales-enablement-strategy-consulting.jpg",
-    "alt": "A quiet moment immediately after the task"
+    "alt": "A quiet moment immediately after the task",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Review the current handoff, role map, assets and recurring breakdowns before prioritizing work. Establish what the team will inspect for improvement.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Record which audience and stage the deliverable supports. A versioned brief or playbook should identify the evidence behind its guidance and who can accept a revision."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Return a ranked set of changes, owners, acceptance checks and the assumptions behind each proposed change.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A team reports weak follow-up but reps receive incomplete account notes. Address the evidence and ownership gap before proposing an additional training step.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "outsourced-sales-event-planning-and-follow-up-services": {
     "title": "Event Meeting Booking and Post-Event Follow-Up Support for B2B Sales Teams",
@@ -326,7 +934,39 @@
     "deliverable": "An event run sheet, meeting schedule and post-event follow-up tracker.",
     "owner": "The partner owner decides eligibility, partner terms and commitments. Support coordinates approved follow-up and documentation.",
     "photo": "/refresh-20261113/home.webp",
-    "alt": "Business development team reviewing market and sales records"
+    "alt": "Business development team reviewing market and sales records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Agree on event format, registration permissions, attendee fields, follow-up eligibility and handoff deadlines. Identify which team owns communications before and after the event.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Record the partner, territory and end-account ownership where relevant. Channel conflicts should go to the owner together with the evidence used to identify them."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Return a tracked event roster, versioned reminders and an assigned follow-up list.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "An attendee submits a general question and asks for a later commercial call. Keep the two requests separate and route each under the approved follow-up rules.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "effective-sales-briefs-creation": {
     "title": "Pre-Meeting Sales Briefs for Business Development Reps",
@@ -340,7 +980,39 @@
     "deliverable": "A one-page brief with source context, questions and known uncertainties.",
     "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
     "photo": "/refresh-20261113/services.webp",
-    "alt": "Business development team reviewing market and sales records"
+    "alt": "Business development team reviewing market and sales records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Collect source evidence such as current account context, pain points, last activity and the specific decision the seller wants from the call.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Record which audience and stage the deliverable supports. A versioned brief or playbook should identify the evidence behind its guidance and who can accept a revision."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Deliver a compact brief with confirmed facts, unanswered questions, useful references and proposed next step.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A CRM note repeats a buyer's old objection after the account has changed leadership. Date the note and flag what needs reconfirming.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "icp-matched-prospect-list-building": {
     "title": "Engineered Target Account and Contact Lists",
@@ -354,7 +1026,39 @@
     "deliverable": "An ICP-matched prospect list with match reasons and contact verification status.",
     "owner": "The growth lead approves segmentation, source criteria and targeting decisions. Staff collect permitted evidence and flag unsupported assumptions.",
     "photo": "/refresh-20261113/research.webp",
-    "alt": "Business development team reviewing market and sales records"
+    "alt": "Business development team reviewing market and sales records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Translate the existing ideal-customer profile into observable fit fields and exclusions. Grade evidence from company, directory and approved data sources before prospecting.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Date evidence and keep first-party confirmation separate from third-party descriptions. Mark unknowns so the growth team can decide whether to fill the gap or exclude the record."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Return list fields, per-account criteria evidence and a separate exception queue for the campaign owner.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A candidate matches industry and size but has no evidence of buying authority in the target location. Retain it as uncertain without changing the criteria.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "lead-scoring": {
     "title": "Lead Health and Fit Assessment",
@@ -417,7 +1121,39 @@
     "deliverable": "An approved mailing list segment with address checks and exclusion reasons.",
     "owner": "The growth lead approves segmentation, source criteria and targeting decisions. Staff collect permitted evidence and flag unsupported assumptions.",
     "photo": "/images/blog-outreach-planning-hero.png",
-    "alt": "Business development team reviewing market and sales records"
+    "alt": "Business development team reviewing market and sales records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Confirm recipient roles, allowed source fields, postal address validation and suppression rules for the intended mailing. Set the deliverable format and address standard up front.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Date evidence and keep first-party confirmation separate from third-party descriptions. Mark unknowns so the growth team can decide whether to fill the gap or exclude the record."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Provide the delivery address record, verification date, duplicate checks and suppressed entries before the approved release.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "A prospect is listed at a former branch and a current headquarters. Hold the entry until there is evidence of the relevant mailing address.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   },
   "sales-call-transcription-services": {
     "title": "Sales Call Recording Transcription and Objection Tagging Support",
@@ -431,6 +1167,38 @@
     "deliverable": "A call summary with tagged objections, decision owners and agreed next steps.",
     "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
     "photo": "/images/research-pipeline-analysis-hero.png",
-    "alt": "Business development team reviewing market and sales records"
+    "alt": "Business development team reviewing market and sales records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set the outreach or research brief",
+          "paragraphs": [
+            "Use authorized recordings and the client's approved retention and access rules. Specify whether timestamps, speaker labels, summaries or action items are expected.",
+            "Describe the business decision the work should support before assigning volume. Agree what qualifies a record, which account or contact fields matter and where the team will document exclusions. Review a few real examples with the person who receives the results so early corrections can shape the rest of the work.",
+            "Record which audience and stage the deliverable supports. A versioned brief or playbook should identify the evidence behind its guidance and who can accept a revision."
+          ]
+        },
+        {
+          "heading": "Define what sales can accept",
+          "paragraphs": [
+            "Return a searchable transcript and labeled action items with uncertainty flags. The sales owner confirms commitments before using them externally.",
+            "Use your CRM or approved campaign system to connect the working record to the next step. Document the source and date of material decisions, the person who accepted the assignment and what to do when the evidence is incomplete. This keeps sales from restarting the same discovery or contacting a prospect twice."
+          ]
+        },
+        {
+          "heading": "Plan for a common handoff gap",
+          "paragraphs": [
+            "Two speakers talk over one another when a commitment is discussed. Mark the passage uncertain and refer the reviewer to its timestamp.",
+            "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who approves external messaging or a commitment?",
+          "answer": "The account or campaign owner clears audience, approved claims and sending. Administrative support can prepare lists, context and draft follow-ups within the agreed work."
+        }
+      ]
+    }
   }
 }
