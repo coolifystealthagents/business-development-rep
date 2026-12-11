@@ -1,0 +1,207 @@
+[
+  {
+    "name": "Sales & marketing",
+    "items": [
+      {
+        "path": "/services/partner-telesales-support",
+        "title": "Channel Partner Telesales Support",
+        "image": "/confirmed-services/partner-telesales-support.jpg"
+      },
+      {
+        "path": "/services/crm-opportunity-support",
+        "title": "CRM opportunity and pipeline hygiene",
+        "image": "/refresh-20261113/service5.webp"
+      },
+      {
+        "path": "/services/inbound-lead-management-services",
+        "title": "Inbound Lead Handling and Qualification Support",
+        "image": "/confirmed-services/inbound-lead-management-services.jpg"
+      },
+      {
+        "path": "/services/lead-scoring",
+        "title": "Lead Health and Fit Assessment",
+        "image": "/images/services-business-development-team.png"
+      },
+      {
+        "path": "/services/lead-qualification-support",
+        "title": "Lead qualification before handoff",
+        "image": "/refresh-20261113/service7.webp"
+      },
+      {
+        "path": "/services/channel-marketing-support",
+        "title": "Partner Marketing and Content Creation",
+        "image": "/confirmed-services/channel-marketing-support.jpg"
+      },
+      {
+        "path": "/services/abm-content-creation",
+        "title": "Personalized Account-Based Content Creation",
+        "image": "/confirmed-services/abm-content-creation.jpg"
+      },
+      {
+        "path": "/services/effective-sales-briefs-creation",
+        "title": "Pre-Meeting Sales Briefs for Business Development Reps",
+        "image": "/refresh-20261113/services.webp"
+      },
+      {
+        "path": "/services/real-time-lead-alerts",
+        "title": "Real-Time Qualified Lead Notification",
+        "image": "/confirmed-services/real-time-lead-alerts.jpg"
+      },
+      {
+        "path": "/services/sales-enablement-strategy-consulting",
+        "title": "Sales Enablement Strategy and Playbook Planning",
+        "image": "/confirmed-services/sales-enablement-strategy-consulting.jpg"
+      },
+      {
+        "path": "/services/warm-transfer-calls",
+        "title": "Warm Transfer Lead Handoff Services",
+        "image": "/confirmed-services/warm-transfer-calls.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/account-engagement-monitoring",
+        "title": "Account Engagement and Opportunity Monitoring",
+        "image": "/confirmed-services/account-engagement-monitoring.jpg"
+      },
+      {
+        "path": "/services/direct-mail-contact-lists",
+        "title": "Direct Mail List Building",
+        "image": "/images/blog-outreach-planning-hero.png"
+      },
+      {
+        "path": "/services/icp-matched-prospect-list-building",
+        "title": "Engineered Target Account and Contact Lists",
+        "image": "/refresh-20261113/research.webp"
+      },
+      {
+        "path": "/services/b2b-contact-list-building",
+        "title": "List Building Services",
+        "image": "/confirmed-services/b2b-contact-list-building.jpg"
+      },
+      {
+        "path": "/services/meeting-coordination",
+        "title": "Meeting coordination",
+        "image": "/refresh-20261113/service6.webp"
+      },
+      {
+        "path": "/services/partnership-research",
+        "title": "Partnership research",
+        "image": "/refresh-20261113/service3.webp"
+      },
+      {
+        "path": "/services/email-deliverability-management",
+        "title": "Sending Domain Setup and Deliverability Management",
+        "image": "/confirmed-services/email-deliverability-management.jpg"
+      },
+      {
+        "path": "/services/account-mapping",
+        "title": "Signal-based account mapping",
+        "image": "/refresh-20261113/service2.webp"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/outsourced-sales-event-planning-and-follow-up-services",
+        "title": "Event Meeting Booking and Post-Event Follow-Up Support for B2B Sales Teams",
+        "image": "/refresh-20261113/home.webp"
+      },
+      {
+        "path": "/services/b2b-appointment-setting-services",
+        "title": "Outsourced B2B Appointment Setting Services",
+        "image": "/confirmed-services/b2b-appointment-setting-services.jpg"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/channel-partner-recruitment",
+        "title": "Channel Partner Recruitment Services",
+        "image": "/confirmed-services/channel-partner-recruitment.jpg"
+      },
+      {
+        "path": "/services/competitive-pricing-analysis",
+        "title": "Competitive Pricing Analysis Support for B2B Sales Teams",
+        "image": "/confirmed-services/competitive-pricing-analysis.jpg"
+      },
+      {
+        "path": "/services/market-research",
+        "title": "Market research for growth teams",
+        "image": "/refresh-20261113/service1.webp"
+      },
+      {
+        "path": "/services/outsourced-channel-partner-onboarding-support-services",
+        "title": "Outsourced Channel Partner Onboarding Support Services",
+        "image": "/confirmed-services/outsourced-channel-partner-onboarding-support-services.jpg"
+      },
+      {
+        "path": "/services/outsourced-sdr-services",
+        "title": "Outsourced SDR Team Services",
+        "image": "/confirmed-services/outsourced-sdr-services.jpg"
+      },
+      {
+        "path": "/services/sales-virtual-assistant",
+        "title": "Sales Virtual Assistant Staffing (Latin America)",
+        "image": "/confirmed-services/sales-virtual-assistant.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/cold-calling-script-development",
+        "title": "Custom Cold Calling Script and Strategy Development",
+        "image": "/confirmed-services/cold-calling-script-development.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/target-account-identification",
+        "title": "Ideal Customer Profile and Target Account Segmentation",
+        "image": "/confirmed-services/target-account-identification.jpg"
+      },
+      {
+        "path": "/services/inbound-call-answering",
+        "title": "Inbound Sales Call Answering",
+        "image": "/confirmed-services/inbound-call-answering.jpg"
+      },
+      {
+        "path": "/services/outreach-operations",
+        "title": "Outreach operations support",
+        "image": "/refresh-20261113/service4.webp"
+      },
+      {
+        "path": "/services/sales-call-transcription-services",
+        "title": "Sales Call Recording Transcription and Objection Tagging Support",
+        "image": "/images/research-pipeline-analysis-hero.png"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/outsourced-lead-handoff-process-documentation-services",
+        "title": "Lead Handoff Process Documentation for BDRs and Account Executives",
+        "image": "/confirmed-services/outsourced-lead-handoff-process-documentation-services.jpg"
+      },
+      {
+        "path": "/services/pipeline-reporting-support",
+        "title": "Sales pipeline and KPI reporting",
+        "image": "/refresh-20261113/service8.webp"
+      }
+    ]
+  }
+]
