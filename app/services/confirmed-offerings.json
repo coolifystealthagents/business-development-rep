@@ -221,7 +221,42 @@
     "deliverable": "A lead-alert template and test log with routing and retry exceptions.",
     "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
     "photo": "/confirmed-services/real-time-lead-alerts.jpg",
-    "alt": "A field note or paper worklist being updated"
+    "alt": "A field note or paper worklist being updated",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree which event should interrupt a rep",
+          "paragraphs": [
+            "Identify the actual event that warrants an alert, such as a demo request or a contact that meets the approved qualification rule. List the qualifying data and the originating systems. A form submission, a qualified inbound record, and an accepted sales handoff are separate states. Decide which one needs a notification and how quickly the receiving team can act.",
+            "Assign an owner, backup, delivery channel, and an acknowledgement rule. Define a fallback for missing territory, after-hours intake, or a lead already owned by another team. The alert should make the next action clear without sharing unnecessary details in a broad channel."
+          ]
+        },
+        {
+          "heading": "Keep the notification short and the record complete",
+          "paragraphs": [
+            "Each alert can show the lead, account, stated intent, source event and time, CRM link, owner, and next action. Use an explicit reason when a case requires fast follow-up. Preserve the detailed evidence in the CRM so notifications remain easy to scan and the rep can find prior account activity.",
+            "Use a stable event or lead identifier to prevent duplicate notices when tools retry. If no rep accepts the record within the agreed window, route it to the named backup and note the original attempt. Review false alarms, duplicate alerts, and missed cases separately to see where the rule needs adjustment."
+          ]
+        },
+        {
+          "heading": "Example of a demo request outside coverage",
+          "paragraphs": [
+            "A named account submits two demo forms after local coverage ends. Both events identify the same contact. The support workflow links the forms to one record, preserves both timestamps, and shows the next staffed owner. The backup path is used only when the approved rule calls for it. The rep sees the current account owner and knows who to involve before making a promise.",
+            "The handoff includes the alert log, acknowledgement status, original source reference, and an exception list. The sales operations owner approves routing changes, channel permissions, and response expectations."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Should every marketing response generate an alert?",
+          "answer": "Choose the events a rep can act on. Routine activity can remain visible in the CRM, with alerts reserved for the triggers the sales owner approves."
+        },
+        {
+          "question": "How do you know whether the alert reached the right person?",
+          "answer": "Track delivery, acknowledgement, reassignment, and the receiving owner. Keep the original delivery record even when a backup accepts."
+        }
+      ]
+    }
   },
   "outsourced-lead-handoff-process-documentation-services": {
     "title": "Lead Handoff Process Documentation for BDRs and Account Executives",
@@ -333,7 +368,42 @@
     "deliverable": "A scorecard with approved definitions, contributing factors and review overrides.",
     "owner": "Sales leadership owns CRM governance, workflow changes and any commercial decision.",
     "photo": "/images/services-business-development-team.png",
-    "alt": "Business development team reviewing market and sales records"
+    "alt": "Business development team reviewing market and sales records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Make fit and buying intent reviewable",
+          "paragraphs": [
+            "Agree which company and contact fields demonstrate fit before introducing a score. Industry, company size, service region, and role may belong in the fit check. Recent inquiry activity, a stated problem, or an agreed buying timeframe may belong in intent. Write down what constitutes evidence and whether each field is required, optional, or a reason to hold the record.",
+            "Keep unknown values visible. Missing company size is different from a verified company outside the approved range. A contact who downloaded a document may show activity while their buying role remains unclear. Record those dimensions separately so a reviewer can see why the record meets one criterion and misses another."
+          ]
+        },
+        {
+          "heading": "Calibrate a small sample with the sales owner",
+          "paragraphs": [
+            "Apply the current scorecard to representative leads from more than one source. Compare the original evidence and final classifications with the sales owner’s disposition. If reviewers interpret a field differently, label the ambiguity and update the rule under the owner’s approval. Record the effective date and identify records that need reevaluation after a change.",
+            "Use a review queue for blocked, stale, or conflicting records. Preserve source links, timestamps, stage, and reporting definitions. When sales rejects a handoff, capture the reason and route patterns to the owner who can refine the scorecard."
+          ]
+        },
+        {
+          "heading": "Example of strong fit with little verified intent",
+          "paragraphs": [
+            "A prospect works at an organization that matches the approved segment and attended a webinar. They have not shared a project, timeline, or requirement. Keep the fit evidence and the activity visible, then route the prospect to the approved follow-up tier. If the prospect later requests a demo, update the record with the new signal and rerun the authorized decision rule.",
+            "A review sheet can show fit evidence, intent facts, unknown values, decision rule version, disposition, and next owner. Any prediction about likelihood to close should be treated as an internal model requiring validation. Keep actual sales outcomes separate from the score."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who decides what a qualified lead is?",
+          "answer": "The sales owner approves the scorecard, thresholds, and exceptions. The support team applies the documented criteria and flags cases where the definitions are unclear."
+        },
+        {
+          "question": "What happens if an older score used different rules?",
+          "answer": "Retain the rule version and score date. Decide with the owner whether to rerun older leads so reports do not combine scores calculated under different conditions."
+        }
+      ]
+    }
   },
   "direct-mail-contact-lists": {
     "title": "Direct Mail List Building",
