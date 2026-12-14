@@ -1,3 +1,4 @@
+import { ServiceReviewPacket, ServiceReviewQuestion } from './services/service-review-packet';
 import { ServiceIntro, ServiceReadingLayout, ServiceStage } from './services/service-reading-layout';
 import { OperatingNotes } from "./services/OperatingNotes";
 import { ConfirmedDirectory } from './services/confirmed-offerings';
@@ -102,6 +103,7 @@ export function ServiceExperience({ s }: { s: Service }) {
     ['workflow', 'Workflow'],
     ['working-example', 'Worked example'],
     ['review-handoff', 'Owner handoff'],
+    ['review-packet', 'Review checklist'],
     ['service-questions', 'FAQ'],
   ] as const;
 
@@ -166,6 +168,7 @@ export function ServiceExperience({ s }: { s: Service }) {
             <List items={s.boundaries} />
           </div>
         </ServiceStage>
+        <ServiceReviewPacket slug={s.slug} />
         <ServiceStage stage="faq" className="rx-detail-faq" id="service-questions">
           <BriefHeading title="Before we begin." />
           <div>
@@ -175,6 +178,7 @@ export function ServiceExperience({ s }: { s: Service }) {
                 <p>{answer}</p>
               </details>
             ))}
+            <ServiceReviewQuestion slug={s.slug} />
           </div>
         </ServiceStage>
         <ServiceDepth slug={s.slug} />

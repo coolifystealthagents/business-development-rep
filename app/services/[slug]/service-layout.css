@@ -604,3 +604,79 @@ main .growth-reading-content > [data-service-stage="workflow"] {
     max-width: 100%;
   }
 }
+
+.growth-review-packet {
+  min-width: 0;
+  border: 1px solid var(--growth-rule);
+  border-radius: .65rem;
+  color: var(--growth-ink);
+  background: #fff;
+}
+
+.growth-review-setup {
+  padding: clamp(1.15rem, 3.5vw, 3rem);
+  border-radius: .6rem .6rem 0 0;
+  border-block-start: .3rem solid var(--growth-accent);
+  background: var(--growth-paper);
+}
+
+.growth-review-eyebrow {
+  margin: 0 0 .45rem;
+  font-size: .8rem;
+  font-weight: 800;
+}
+
+.growth-review-setup h2 {
+  max-width: 24ch;
+  margin-block: 0 .7rem;
+  font-size: clamp(1.85rem, 3.2vw, 3.3rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.growth-review-setup > p:last-child,
+.growth-review-check p {
+  max-width: 63ch;
+  margin: 0;
+  line-height: 1.65;
+}
+
+.growth-review-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.growth-review-fields,
+.growth-review-check {
+  min-width: 0;
+  padding: clamp(1.1rem, 3vw, 2.6rem);
+}
+
+.growth-review-check {
+  border-inline-start: 1px solid var(--growth-rule);
+}
+
+.growth-review-grid h3 {
+  margin: 0 0 .65rem;
+  font-size: clamp(1.22rem, 1.8vw, 1.6rem);
+}
+
+.growth-review-fields ul {
+  margin: 0;
+  padding-inline-start: 1.15rem;
+}
+
+.growth-review-fields li + li {
+  margin-top: .3rem;
+}
+
+@media (max-width: 760px) {
+  .growth-review-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .growth-review-check {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--growth-rule);
+  }
+}

@@ -1,0 +1,478 @@
+{
+  "market-research": {
+    "title": "Frame the decision before collecting sources",
+    "setup": "Start with one buyer segment, a geography, and the decision the brief should support. A comparison of replacement options for existing customers needs different evidence from an early look at a new market. Agree which product pages, public reports, and internal notes can be used before assigning research.",
+    "fields": [
+      "Research question",
+      "segment and geography",
+      "dated source links",
+      "evidence summary",
+      "open questions and their owner"
+    ],
+    "review": "Ask a reviewer to pick one finding and trace it to the relevant passage. Check whether the source covers the same period and audience as the brief. If two sources describe different segments, show both observations and explain where the comparison breaks down.",
+    "question": "How is an unverified market assumption handled?",
+    "answer": "Keep it in the open questions alongside the evidence needed to resolve it. The growth lead can narrow the question, approve another source, or defer the decision."
+  },
+  "account-mapping": {
+    "title": "Start with a single account and a buying question",
+    "setup": "Choose one account and identify the decision the map should help with, such as finding who evaluates a proposed integration. Start from a dated CRM export and approved public records. Mark the difference between a confirmed role, an inferred relationship, and a position that is still unknown.",
+    "fields": [
+      "Account and subsidiary",
+      "person and role",
+      "source date",
+      "relationship confidence",
+      "owner of the next check"
+    ],
+    "review": "Have the account owner review the ambiguous connections first. A finance contact listed on an old project may no longer own budget approval. The map should show the age of that evidence and give the owner a clear question for discovery.",
+    "question": "Can the map show a likely decision-maker?",
+    "answer": "Yes, if the basis and uncertainty are visible. The account owner can confirm the relationship before relying on it for outreach or assigning responsibility."
+  },
+  "partnership-research": {
+    "title": "Define what a worthwhile partner conversation would cover",
+    "setup": "Pick one partnership motion, such as a referral relationship for a particular buyer segment. Provide the territory, partner exclusions, and any past discussions the team may reference. A short comparison of public programs is useful when it identifies the areas the partner lead needs to test in conversation.",
+    "fields": [
+      "Partner model and territory",
+      "overlapping customer segment",
+      "public program terms",
+      "dated sources",
+      "decision questions"
+    ],
+    "review": "Review the records for claims that imply an agreement. If a firm describes a reseller program but offers no public territory details, keep the territory open and include a question for the partner lead. The brief should help the owner plan discovery and compare candidates consistently.",
+    "question": "Do published partner terms establish what we can offer?",
+    "answer": "Use them as context for discussion. Your partner lead confirms the current terms and approves any commitment to a prospective partner."
+  },
+  "outreach-operations": {
+    "title": "Make one approved outreach queue reviewable",
+    "setup": "Bring one recipient segment, an approved message version, and a clear rule for when follow-up stops. Match the queue to the records your sales owner has cleared for contact. Route replies involving consent, a sensitive question, or an unexpected commercial discussion to their named owner.",
+    "fields": [
+      "Contact and campaign",
+      "approved message version",
+      "last activity",
+      "reply or opt-out status",
+      "next action and owner"
+    ],
+    "review": "Sample a waiting reply, a clear opt-out, and an ordinary follow-up. The queue should show what the team can do next for each record. Check that an opt-out stays visible if someone imports or reviews the record again.",
+    "question": "Who decides whether an unusual reply gets a response?",
+    "answer": "Route the original reply and context to the owner your sales team designates. They approve the next message or decide to close the item."
+  },
+  "crm-opportunity-support": {
+    "title": "Agree which CRM fields the queue can update",
+    "setup": "Start with one pipeline view and a written list of the fields support may maintain. Establish the source for ownership, stage notes, and next actions. If an activity note suggests the deal moved while the stage field still shows discovery, capture the conflict for review.",
+    "fields": [
+      "Opportunity ID",
+      "approved field or correction",
+      "source activity",
+      "current owner",
+      "unresolved discrepancy"
+    ],
+    "review": "Compare a few completed records against the source notes. An update should preserve important context, keep the latest activity traceable, and flag any change outside support permissions. The reviewer should be able to approve or send back the correction without re-reading every meeting note.",
+    "question": "Can support close or move a deal based on a note?",
+    "answer": "Only use the update rules and permissions your team has approved. If the stage or close decision depends on judgment, attach the evidence and take it to the opportunity owner."
+  },
+  "meeting-coordination": {
+    "title": "Prepare one meeting from invitation through follow-up",
+    "setup": "Share the organizer, attendees, approved calendar access, and the purpose of the discussion. Confirm the time zone and any access requirements before sending the invitation. If a participant cannot attend, leave the organizer a clear choice between rescheduling and proceeding with an approved backup.",
+    "fields": [
+      "Meeting objective",
+      "attendee list and time zones",
+      "invite status",
+      "preparation links",
+      "unresolved scheduling decision"
+    ],
+    "review": "Check the current invitation against the agreed time, location, and briefing materials. Afterward, match next actions to the organizer’s notes and leave unclear assignments for confirmation. Use a single updated record so participants can see the current plan.",
+    "question": "What if an important attendee has not accepted?",
+    "answer": "Record the outstanding RSVP and bring it to the organizer before the meeting. They decide whether that person is required or whether an alternate arrangement is suitable."
+  },
+  "lead-qualification-support": {
+    "title": "Turn one qualification rubric into a reviewable queue",
+    "setup": "Pick one lead source and define which criteria produce a pass, a confirmed mismatch, or a record that needs more information. Share examples from each group. A lead with a fitting organization but no stated need can stay pending with a specific question for the sales owner.",
+    "fields": [
+      "Lead source and record ID",
+      "fit criteria checked",
+      "supporting detail",
+      "missing evidence",
+      "assigned reviewer"
+    ],
+    "review": "Have the reviewer compare the evidence with the approved rubric before accepting the queue. The reason for the status should be understandable from the record alone. Keep unanswered questions separate so an incomplete lead is not treated as a confirmed mismatch.",
+    "question": "Can a promising record move forward with unanswered questions?",
+    "answer": "Your sales owner decides when an exception is appropriate. The queue can show why it looks promising, which criteria are unresolved, and who should make the decision."
+  },
+  "pipeline-reporting-support": {
+    "title": "Define a snapshot your team can reconcile",
+    "setup": "Choose the CRM view, reporting time zone, and cutoff before preparing the first pack. Agree how to count items with missing owners or stage notes that conflict with the system field. Let the meeting agenda determine which views need to come first.",
+    "fields": [
+      "Report cutoff and source view",
+      "stage movement",
+      "overdue actions",
+      "data exceptions",
+      "correction owner"
+    ],
+    "review": "Check one movement, one missing owner, and one stale next action against the underlying records. If a change arrived after the cutoff, leave it in the correction log or the next period as agreed. This keeps two reports comparable without hiding new activity.",
+    "question": "How are discrepancies shown to leadership?",
+    "answer": "Use a short exception list with a source, a proposed correction, and a named owner. Keep pending corrections separate from the figures already accepted for the report."
+  },
+  "abm-content-creation": {
+    "title": "Anchor the brief in one account fact",
+    "setup": "Choose one account, buyer role, and approved format before drafting. Attach the public initiative or conversation note that justifies the angle. If the only evidence is a broad corporate announcement, keep the wording narrow until the account owner confirms what matters to the intended reader.",
+    "fields": [
+      "Account and audience",
+      "dated supporting fact",
+      "proposed message angle",
+      "evidence and review notes",
+      "publishing owner"
+    ],
+    "review": "Ask the reviewer to separate facts about the target account from proposed sales language. Check that the draft suits the reader’s role and that the source still supports the timing. Keep variants tied to the same agreed facts so edits remain easy to track.",
+    "question": "Who approves a reference to an account’s priority?",
+    "answer": "The account owner should confirm any interpretation of the priority. Mark an unconfirmed interpretation as a review question in the working brief."
+  },
+  "account-engagement-monitoring": {
+    "title": "Agree which signals deserve an account owner’s time",
+    "setup": "Start with a named watchlist and the signals your team considers useful. Define how to log dates, shared domains, and duplicate events. A company-domain visit or an event registration can prompt a review, while the person, buying team, or intent may still be unknown.",
+    "fields": [
+      "Account or unresolved match",
+      "event type and time",
+      "approved source",
+      "match confidence",
+      "recommended reviewer"
+    ],
+    "review": "Have an account owner inspect a repeat event, a strong match, and a record that cannot be assigned. Keep the original signal available so they can distinguish an account-level observation from an individual action. Route uncertain matches for review before using them to change priority.",
+    "question": "Does a signal mean the account is ready for outreach?",
+    "answer": "It gives the account owner context for a decision. Log the source and what the signal actually shows so the owner can judge whether outreach fits the agreed criteria."
+  },
+  "b2b-appointment-setting-services": {
+    "title": "Define when an appointment is ready for the calendar",
+    "setup": "Provide the buyer criteria, scheduling options, and approved language for confirming an appointment. Agree what qualifies a prospect for a meeting and what requires review. If a prospect asks for a guarantee or a commercial exception, record the question and route it before making a commitment.",
+    "fields": [
+      "Prospect role and company",
+      "qualification notes",
+      "time zone and meeting slot",
+      "confirmation status",
+      "sales owner"
+    ],
+    "review": "Check the booking against the prospect’s availability and the owner’s calendar. Include a short reason for the meeting, any outstanding question, and the information the seller should have before joining. Leave tentative bookings clearly labeled until accepted.",
+    "question": "Can we track a prospect who is interested but has not committed?",
+    "answer": "Yes. Keep the status and agreed next step visible so the sales owner can distinguish tentative interest from a confirmed appointment."
+  },
+  "b2b-contact-list-building": {
+    "title": "Write the source and verification rules first",
+    "setup": "Share one target segment and the contact fields the team needs for its next work. Agree which sources are permitted, how current a role must be, and how to handle duplicates. When two permitted sources show different job titles, retain the evidence and send the conflict for review.",
+    "fields": [
+      "Company and contact role",
+      "approved source link",
+      "date checked",
+      "verification status",
+      "unresolved field or exclusion"
+    ],
+    "review": "Review a sample of matched, excluded, and unresolved records. The segment should be usable without guessing which fields have been confirmed. Check that exclusions and uncertain matches can be distinguished from finished records before a list is handed over.",
+    "question": "What happens if a contact field cannot be verified?",
+    "answer": "Mark the field as unverified and retain the permitted evidence. The list owner can approve further checking, accept an incomplete record, or exclude it."
+  },
+  "channel-marketing-support": {
+    "title": "Establish a joint brief with named approvers",
+    "setup": "Begin with one co-marketing activity and identify who owns the message and each asset on both teams. List the delivery dates and approval dependencies before building the schedule. Keep draft offers and proposed launch dates flagged when either partner still needs to approve them.",
+    "fields": [
+      "Campaign purpose",
+      "asset and version",
+      "approval status",
+      "due date",
+      "partner and internal owners"
+    ],
+    "review": "Review the brief for dependencies, including which assets can go live after sign-off and which are still drafts. Check that the partner receives the current version and that the tracker records any date change. Route decisions involving budget, terms, or usage rights to the named approver.",
+    "question": "Can a draft be shared before both teams have approved it?",
+    "answer": "Follow the agreed sharing procedure. Label the draft with its review status and use the approved route for getting feedback."
+  },
+  "channel-partner-recruitment": {
+    "title": "Decide what makes a candidate worth a conversation",
+    "setup": "Choose the partner type and territory before building a candidate list. Share eligibility criteria and any exclusions so the team can compare firms on the same basis. If the company’s website uses broad terms such as solution partner, record what is observable and identify what needs direct confirmation.",
+    "fields": [
+      "Candidate and territory",
+      "apparent partner model",
+      "evidence of fit",
+      "exclusions or unknowns",
+      "assigned partner lead"
+    ],
+    "review": "Check the shortlist against the stated criteria using a few strong and borderline entries. Each record should explain why it merits review and where evidence is missing. The partner lead can then prioritize discovery without treating the list as an approved roster.",
+    "question": "Can the shortlist include an organization with incomplete eligibility information?",
+    "answer": "Yes, if it is marked for review with a clear question. The partner lead decides whether to contact the candidate and confirms eligibility."
+  },
+  "cold-calling-script-development": {
+    "title": "Give the rep one approved opening and a clear next step",
+    "setup": "Choose the audience, reason for the call, and approved value proposition. Collect a few typical objections and identify which questions the rep should escalate. A script for introducing an unfamiliar product should give the prospect room to respond before asking for a meeting.",
+    "fields": [
+      "Audience and call objective",
+      "approved opening",
+      "common objections",
+      "stop and escalation language",
+      "approval version"
+    ],
+    "review": "Read the draft aloud with a reviewer. Check that each branch sounds natural, fits the call goal, and gives the rep a clear way to end or escalate the conversation. Flag statements about pricing, delivery dates, or outcomes that need approval.",
+    "question": "Can reps adapt the script in conversation?",
+    "answer": "The sales owner decides how much flexibility is appropriate. Mark which wording must stay fixed, which language reps can adapt, and which topics require an approved answer."
+  },
+  "competitive-pricing-analysis": {
+    "title": "Define the comparable purchase before collecting prices",
+    "setup": "Pick the buying scenario, region, and billing period so each price can be interpreted in context. Capture public plan details and recording dates. If one vendor quotes per seat and another lists a platform fee, keep both charging models visible before drawing a comparison.",
+    "fields": [
+      "Vendor and plan",
+      "public source and capture date",
+      "currency and billing unit",
+      "included features or limits",
+      "unknowns"
+    ],
+    "review": "Ask a reviewer to reproduce a comparison using the original sources. Identify whether taxes, minimum seat counts, or annual billing affect the figures. Describe quotes or missing options as unknown until your team has permission and sufficient evidence to include them.",
+    "question": "How do you compare a vendor that only provides a quote?",
+    "answer": "Record the pricing model as quote-based and list the relevant questions. A sales or growth lead can decide whether a quote is necessary for the buying scenario."
+  },
+  "direct-mail-contact-lists": {
+    "title": "Make mailing readiness distinct from list membership",
+    "setup": "Agree the geographic segment, required address fields, approved source, and suppression rules. Start with one mailing batch so the team can review address gaps before preparing the export. Keep undeliverable or incomplete addresses separate and record the reason for each exclusion.",
+    "fields": [
+      "Recipient or organization",
+      "address fields",
+      "verification source and date",
+      "suppression status",
+      "exclusion reason"
+    ],
+    "review": "Review a deliverable record, an ambiguous suite number, and an excluded address. Confirm that the approved export contains only the fields needed for mailing and that the owner can reproduce the exclusions. The review version should make unresolved items easy to spot.",
+    "question": "Who decides whether an uncertain address stays in the mailing?",
+    "answer": "The owner of the mailing segment makes the decision. Route the address and its evidence for review before it is included in an approved export."
+  },
+  "effective-sales-briefs-creation": {
+    "title": "Give the seller a brief they can scan before the call",
+    "setup": "Identify the meeting objective, account, and buyer roles before collecting context. Use the most recent approved notes and public sources to capture the key facts. Keep discovery questions separate from confirmed information so the seller knows what needs testing in the conversation.",
+    "fields": [
+      "Meeting objective",
+      "stakeholder roles",
+      "source-backed account facts",
+      "open discovery questions",
+      "seller review notes"
+    ],
+    "review": "Ask the seller to trace the most important claim back to its source and identify the next question to ask. A brief should help them prepare even when some context is missing. Note when an assumption came from an older conversation or a different buying team.",
+    "question": "How should older discovery notes be used?",
+    "answer": "Keep the date and source visible. The seller can choose which details to confirm again and which still apply to the current meeting."
+  },
+  "email-deliverability-management": {
+    "title": "Review one approved sending stream at a time",
+    "setup": "Start with one sender or campaign and name the owner of configuration changes. Define which logs and reports are approved for review, and how bounces, invalid addresses, and opt-outs are classified. Look for changes in the recorded evidence before proposing any action.",
+    "fields": [
+      "Sender or campaign",
+      "reporting period",
+      "bounce and exception category",
+      "source record",
+      "recommended owner"
+    ],
+    "review": "Compare findings with the original sending logs to separate a repeated problem from an isolated event. Record the configuration or list questions for the appropriate owner. Keep suppression records clear so they stay effective in later list reviews.",
+    "question": "Who approves a sending change after a problem is flagged?",
+    "answer": "The designated sender or sales owner approves it. Document the observation, link to the underlying report, and record the outcome after the owner reviews the issue."
+  },
+  "icp-matched-prospect-list-building": {
+    "title": "Turn your customer profile into visible match rules",
+    "setup": "Provide the sectors, company characteristics, and exclusion criteria that define the profile. Select approved data sources and write down how to handle missing values before building the segment. If a company fits the sector but its size is unclear, surface that gap for review.",
+    "fields": [
+      "Prospect and company",
+      "matched criteria",
+      "source and date",
+      "verification status",
+      "exclusion or review reason"
+    ],
+    "review": "Check varied examples, including a clear fit and a borderline record. The reviewer should be able to see which evidence supports the match and which criteria remain open. Record the owner’s decision when the profile leaves room for judgment.",
+    "question": "What if two signals disagree about fit?",
+    "answer": "Keep both dated observations and identify the affected criterion. Your growth lead can approve an exception or hold the prospect while the team resolves the discrepancy."
+  },
+  "inbound-call-answering": {
+    "title": "Agree the handoff for each common inbound call",
+    "setup": "Start with your approved greeting, call categories, and contact routes. Clarify what information the caller should provide and what the answering team may share. Identify a fallback contact for urgent requests or calls that do not have an obvious owner.",
+    "fields": [
+      "Caller’s name and organization when shared",
+      "reason for the call",
+      "approved contact details",
+      "handoff status",
+      "next owner"
+    ],
+    "review": "Sample an ordinary inquiry, an urgent request, and a call that needs a callback. The log should distinguish a completed transfer from a message that still needs action. Give receiving staff enough context to follow up using the approved process.",
+    "question": "What if the caller asks a question outside the approved script?",
+    "answer": "Record the question and use the designated handoff path. The responsible owner can provide the answer or approve a callback."
+  },
+  "inbound-lead-management-services": {
+    "title": "Build a queue around one inbound source",
+    "setup": "Select one form, inbox, or lead source to begin. Confirm which fields are required, who reviews new inquiries, and what happens if the record lacks enough information for routing. Establish the first response expectation and identify when to request clarification.",
+    "fields": [
+      "Submission source and time",
+      "required fields",
+      "qualification status",
+      "assigned owner",
+      "agreed response deadline"
+    ],
+    "review": "Review the queue for duplicate entries, new items without an owner, and records waiting for more information. Keep context from the original submission so a reviewer can see why a lead was routed. Check that the fallback path is clear for a record that cannot be assigned.",
+    "question": "What if a lead comes through twice?",
+    "answer": "Link the related submissions under the agreed process and preserve the extra context. If ownership is unclear, route the proposed consolidation for review."
+  },
+  "lead-scoring": {
+    "title": "Translate approved scoring rules into an explainable record",
+    "setup": "Start with a defined scoring model and examples that cover strong matches, weak matches, and unknown values. Agree which inputs are permitted and how a reviewer records an override. Mark missing evidence according to the model so the score does not imply a fact the record lacks.",
+    "fields": [
+      "Record ID",
+      "model version",
+      "contributing factors",
+      "missing values or override reason",
+      "reviewer"
+    ],
+    "review": "Recalculate a small sample from the named inputs. The reviewer should understand why each score falls where it does and see which parts came from a documented override. Keep model revisions dated before comparing scores across periods.",
+    "question": "Can the team override a score?",
+    "answer": "Use the override procedure sales leadership has approved. Capture the original score, the reason for the change, and the person who approved it."
+  },
+  "outsourced-channel-partner-onboarding-support-services": {
+    "title": "Create a partner checklist that exposes blockers",
+    "setup": "Start with one approved partner and the onboarding milestone the team wants to reach. Confirm the required materials, who can grant access, and which steps depend on written approval. Keep credentials and agreements in the approved systems while the checklist records their status.",
+    "fields": [
+      "Partner and onboarding stage",
+      "approved materials",
+      "access or training status",
+      "blocker and owner",
+      "sign-off"
+    ],
+    "review": "Review open items before a handoff meeting. The checklist should show which materials were shared, which approval is pending, and who can resolve each dependency. Record decisions separately from routine reminders so progress can be reviewed without confusion.",
+    "question": "Who can clear an exception to the onboarding checklist?",
+    "answer": "The partner owner or designated approver decides. Record the requested exception and the relevant supporting information before the owner reviews it."
+  },
+  "outsourced-lead-handoff-process-documentation-services": {
+    "title": "Document a handoff using real queue examples",
+    "setup": "Choose a single transfer, such as inbound intake to an account executive, and bring redacted records for routine and incomplete cases. Confirm required fields and the accepting owner. Capture the return path so a seller knows what to do when the record is not ready.",
+    "fields": [
+      "Handoff trigger",
+      "required fields and examples",
+      "accepting owner",
+      "return path",
+      "document version and approver"
+    ],
+    "review": "Walk through a complete case and a case with a missing field. Ask the receiving team to identify the correct next action using the draft alone. Record where instructions were unclear and update the checklist before making the revised version available.",
+    "question": "How do we keep the document useful when routing changes?",
+    "answer": "Name a document owner and record the approval date. When routing changes, test the revision against a current example and update the shared version."
+  },
+  "outsourced-sales-event-planning-and-follow-up-services": {
+    "title": "Connect the event run sheet to the follow-up queue",
+    "setup": "Choose one event and confirm the schedule, meeting owners, and approved follow-up approach. Keep attendee information in the agreed system. Before the event, identify who handles last-minute rescheduling and which notes the team should capture after a conversation.",
+    "fields": [
+      "Event schedule",
+      "attendee or meeting status",
+      "brief conversation notes",
+      "approved next action",
+      "follow-up owner"
+    ],
+    "review": "Compare the closing run sheet with the follow-up tracker. A missed meeting, a conversation with no next step, and an accepted follow-up should have different statuses. Flag open questions so the lead owner can decide how to proceed.",
+    "question": "How do you handle a contact with unfamiliar follow-up preferences?",
+    "answer": "Use the approved event procedure and preserve the contact’s stated preferences. Route uncertain outreach decisions to the owner before adding them to a follow-up queue."
+  },
+  "outsourced-sdr-services": {
+    "title": "Define one pilot queue and its acceptance rules",
+    "setup": "Pick a segment and specify how your team accepts, returns, or rejects a handoff. Share the approved message and stop conditions. Work through redacted examples before launch so the prospecting team knows which details the receiving seller needs to move forward.",
+    "fields": [
+      "Prospect and campaign",
+      "approved message version",
+      "qualification evidence",
+      "reply or opt-out status",
+      "accepting owner"
+    ],
+    "review": "Review the first handoffs against the acceptance checklist. When a seller returns a record, capture the specific missing item and identify whether it belongs in research, follow-up, or review. Summarize recurring issues so the sales lead can refine the queue.",
+    "question": "Can the pilot expand to another segment?",
+    "answer": "Your sales lead can approve another segment after the first queue has a clear review process. Set the new eligibility and messaging rules before adding records."
+  },
+  "partner-telesales-support": {
+    "title": "Set the partner context before the first follow-up",
+    "setup": "Choose one group of partner records and agree the reason for contact. Share approved talking points, past interaction notes, and the limits on what the team can offer. If the partner raises a terms question, record it accurately and send it to the relationship owner.",
+    "fields": [
+      "Partner and contact role",
+      "purpose of the call",
+      "latest approved talking points",
+      "outcome and next action",
+      "named owner"
+    ],
+    "review": "Review the follow-up log for clarity about what was discussed and what was agreed. The partner owner should be able to distinguish an information request from a commitment or escalation. Keep the next action and ownership current when a case is returned.",
+    "question": "Can support discuss a proposed commercial term?",
+    "answer": "Use the approved talking points. Capture questions that go beyond them and send the original context to the partner owner for a decision."
+  },
+  "real-time-lead-alerts": {
+    "title": "Test the alert with realistic routing cases",
+    "setup": "Choose one approved trigger and define who should receive it. Describe what happens with missing owners, repeated events, and retries. Use test records to verify that the alert carries enough context and that it does not expose fields the recipient does not need.",
+    "fields": [
+      "Trigger and source record",
+      "routing destination",
+      "test outcome",
+      "duplicate or retry handling",
+      "reviewing owner"
+    ],
+    "review": "Run a standard case, a repeat event, and a record with no assigned owner. Review the alert and the log together so the team can see which events were delivered and which reached the fallback path. Keep changes to routing rules visible for approval.",
+    "question": "What happens when an alert cannot be routed?",
+    "answer": "Use your agreed fallback and record the reason. The alert owner can correct the routing rule or assign an approved reviewer before the flow is used more broadly."
+  },
+  "sales-call-transcription-services": {
+    "title": "Agree what the summary should preserve",
+    "setup": "Share the approved recording source, access rules, and the desired level of detail. Define how to flag unclear audio and whether the summary needs timestamps. For decisions or commitments, preserve enough surrounding context for the reviewer to confirm who said what.",
+    "fields": [
+      "Call record and date",
+      "available timestamps",
+      "objections or decisions",
+      "action and owner",
+      "uncertain wording"
+    ],
+    "review": "Check sensitive or consequential statements against the recording. A summary should distinguish a proposal from an agreed next step and keep unclear wording marked for review. Follow the route your team has approved for sharing transcripts and source recordings.",
+    "question": "What happens if a commitment is difficult to hear?",
+    "answer": "Mark the relevant segment and ask the reviewer to confirm it from the source or with the speaker. Avoid treating an uncertain statement as an agreed action."
+  },
+  "sales-enablement-strategy-consulting": {
+    "title": "Choose one sales problem the roadmap should address",
+    "setup": "Begin with a narrow issue, such as inconsistent handoffs between discovery and proposal. Share approved examples of current briefs, checklists, and feedback. Confirm who decides priorities and how the team will review the proposed changes before drafting the roadmap.",
+    "fields": [
+      "Problem statement",
+      "source examples",
+      "proposed enablement deliverable",
+      "dependency and owner",
+      "decision required"
+    ],
+    "review": "Check that each proposed item addresses a named problem in the workflow. Identify what depends on leadership approval or another team’s input. Keep open decisions separate from items already accepted so the roadmap can guide the next review meeting.",
+    "question": "Does the roadmap authorize process changes?",
+    "answer": "The roadmap gives sales leadership a set of proposed changes and review criteria. The designated owners decide what to adopt and how to roll it out."
+  },
+  "sales-virtual-assistant": {
+    "title": "Define the worklist before assigning daily support",
+    "setup": "Start with the approved queues and supporting tools the assistant can access. Agree which updates they can complete, how to note exceptions, and when to escalate. A daily brief is more useful when routine completion and items awaiting a decision appear in separate groups.",
+    "fields": [
+      "Date and queue",
+      "completed action",
+      "source record",
+      "exception or approval needed",
+      "next owner"
+    ],
+    "review": "Ask the reviewer to compare a few entries with the source records. The brief should identify what moved, what still needs attention, and what the assistant could not resolve. Keep permission or workflow changes on the owner’s decision list.",
+    "question": "Can the daily worklist include urgent or sensitive requests?",
+    "answer": "Include them under the approved escalation procedure. Identify the responsible reviewer and record the status so the team can see what is still pending."
+  },
+  "target-account-identification": {
+    "title": "Write down what qualifies an organization as a target",
+    "setup": "Provide the segment, region, exclusions, and sources before starting the account search. Agree how to handle subsidiaries, mergers, or organizations with unclear operations. For every candidate, capture the fit reason and the source date so the owner can make an informed decision.",
+    "fields": [
+      "Account and parent if relevant",
+      "fit criteria and source date",
+      "territory",
+      "exclusion or uncertainty",
+      "decision owner"
+    ],
+    "review": "Review clear fits and borderline candidates together. Where the source only supports a parent-company match, flag the subsidiary for confirmation. A target account should have enough evidence to explain why it is proposed and what the owner still needs to check.",
+    "question": "Do parent companies and subsidiaries appear as one record?",
+    "answer": "Follow the structure your growth lead approves. Preserve both identities and their relationship so the owner can decide where qualification or outreach belongs."
+  },
+  "warm-transfer-calls": {
+    "title": "Confirm how the receiving person accepts a transfer",
+    "setup": "Agree which requests qualify for a live transfer, who can receive them, and what to do if the intended owner is unavailable. Capture the reason for the call and the context needed to brief the receiver. Define which information the caller is comfortable sharing and what can travel in the handoff.",
+    "fields": [
+      "Caller context",
+      "transfer reason",
+      "receiving team or person",
+      "acceptance status",
+      "fallback or callback action"
+    ],
+    "review": "Check that the record distinguishes a welcomed transfer, a waiting handoff, and a callback that has been requested. If the receiving owner declines or is unavailable, show who holds the case next. The caller should receive the approved update for that outcome.",
+    "question": "What if nobody can accept the transfer?",
+    "answer": "Use the agreed fallback and give the caller the approved next-step information. Record who owns the callback or follow-up."
+  }
+}

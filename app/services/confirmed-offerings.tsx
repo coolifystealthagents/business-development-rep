@@ -1,3 +1,4 @@
+import { ServiceReviewPacket, ServiceReviewQuestion } from './service-review-packet';
 import { ServiceIntro, ServiceReadingLayout, ServiceStage } from './service-reading-layout';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -57,7 +58,7 @@ export function ConfirmedDirectory() {
   </section>;
 }
 
-export function ConfirmedOffering({ offering }: { offering: Offering }) {
+export function ConfirmedOffering({ offering, slug }: { offering: Offering; slug: string }) {
   return <article className="confirmed-offering growth-service-page">
     <ServiceIntro
       title={offering.editorial?.heading ?? offering.title}
@@ -74,6 +75,7 @@ export function ConfirmedOffering({ offering }: { offering: Offering }) {
       ['offering-workflow', 'Workflow'],
       ['offering-example', 'Worked example'],
       ['offering-handoff', 'Owner handoff'],
+      ['review-packet', 'Review checklist'],
       ['offering-faq', 'FAQ'],
     ]}>
       <ServiceStage stage="scope" id="offering-scope">
@@ -101,6 +103,7 @@ export function ConfirmedOffering({ offering }: { offering: Offering }) {
       <ServiceStage stage="handoff" id="offering-handoff" className="growth-reading-handoff">
         <h2>The handoff your team can review</h2><p>{offering.deliverable}</p><h3>Who owns the decision</h3><p>{offering.owner}</p>
       </ServiceStage>
+      <ServiceReviewPacket slug={slug} />
       <ServiceStage stage="faq" id="offering-faq" className="rx-detail-faq">
         <h2>Questions before starting</h2>
         <details><summary>What should be included in the first example?</summary><p>{offering.deliverable} Use fictional or redacted records when scoping the work.</p></details>
@@ -108,6 +111,7 @@ export function ConfirmedOffering({ offering }: { offering: Offering }) {
         {offering.editorial?.questions.map(({ question, answer }) => (
           <details key={question}><summary>{question}</summary><p>{answer}</p></details>
         ))}
+        <ServiceReviewQuestion slug={slug} />
       </ServiceStage>
       <ScopeExample id={offering.editorial?.heading ?? offering.title} />
       <ServiceStage stage="contact" as="footer" className="growth-reading-next">
