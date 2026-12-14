@@ -25,3 +25,54 @@ export function ServiceReadingLayout({
     </div>
   );
 }
+
+export function ServiceIntro({
+  title,
+  description,
+  directoryLink,
+  actions,
+  image,
+}: {
+  title: string;
+  description: string;
+  directoryLink: ReactNode;
+  actions: ReactNode;
+  image: ReactNode;
+}) {
+  return (
+    <header className="nx-wrap rx-detail-hero" data-unified-service-intro="" data-long-title={title.length > 48 ? "" : undefined}>
+      {directoryLink}
+      <div className="rx-detail-heading">
+        <div className="service-layout-title" data-service-masthead="brief-and-photo">
+          <p className="nx-label">Business Development Rep</p>
+          <h1>{title}</h1>
+        </div>
+        <div>
+          <p className="nx-lead">{description}</p>
+          <div className="nx-actions">{actions}</div>
+        </div>
+        {image}
+      </div>
+    </header>
+  );
+}
+
+export function ServiceStage({
+  id,
+  stage,
+  as: Tag = 'section',
+  className = '',
+  children,
+}: {
+  id?: string;
+  stage: 'scope' | 'workflow' | 'example' | 'handoff' | 'faq' | 'contact';
+  as?: 'section' | 'footer';
+  className?: string;
+  children: ReactNode;
+}) {
+  return (
+    <Tag id={id} data-service-stage={stage} className={className || undefined}>
+      {children}
+    </Tag>
+  );
+}

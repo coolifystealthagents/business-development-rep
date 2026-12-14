@@ -1,4 +1,4 @@
-import { ServiceReadingLayout, type ReadingSection } from './services/service-reading-layout';
+import { ServiceIntro, ServiceReadingLayout, ServiceStage } from './services/service-reading-layout';
 import { OperatingNotes } from "./services/OperatingNotes";
 import { ConfirmedDirectory } from './services/confirmed-offerings';
 import { serviceEditorial } from './services/editorial';
@@ -97,13 +97,13 @@ function BriefHeading({label,title,body}:{label?:string;title:string;body?:strin
 function BriefList({title,items}:{title:string;items:string[]}){return <div className="rx-brief-list"><h3>{title}</h3><List items={items}/></div>}
 export function ServiceExperience({ s }: { s: Service }) {
   const editorial = serviceEditorial[s.slug];
-  const sections: ReadingSection[] = [
+  const sections = [
     ['scope', 'Scope'],
     ['workflow', 'Workflow'],
     ['working-example', 'Worked example'],
-  ];
-  if (editorial) sections.push(['review-handoff', 'Owner handoff']);
-  sections.push(['service-questions', 'FAQ']);
+    ['review-handoff', 'Owner handoff'],
+    ['service-questions', 'FAQ'],
+  ] as const;
 
   const schema = {
     '@context': 'https://schema.org',
@@ -117,38 +117,31 @@ export function ServiceExperience({ s }: { s: Service }) {
   return (
     <Wrap className="rx-detail">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
-      <header className="nx-wrap rx-detail-hero">
-        <a className="nx-back" href="/services">← All services</a>
-        <div className="rx-detail-heading">
-          <div className="service-layout-title" data-service-masthead="brief-and-photo">
-            <p className="nx-label">{d.brand}</p>
-            <h1>{editorial?.[0] ?? s.title}</h1>
-          </div>
-          <div>
-            <p className="nx-lead">{s.description}</p>
-            <div className="nx-actions">
-              <Action>Discuss this service</Action>
-              <Action href="#scope" quiet>Read the working brief</Action>
-            </div>
-          </div>
-          <Photo src={s.image} alt={s.alt} priority />
-        </div>
-      </header>
+      <ServiceIntro
+        title={editorial?.[0] ?? s.title}
+        description={s.description}
+        directoryLink={<a className="nx-back" href="/services">← All services</a>}
+        image={<Photo src={s.image} alt={s.alt} priority />}
+        actions={<>
+          <Action>Discuss this service</Action>
+          <Action href="#scope" quiet>Read the working brief</Action>
+        </>}
+      />
 
       <ServiceReadingLayout sections={sections}>
-        <section className="rx-context" id="scope">
-          <p className="rx-context-intro">{s.intro}</p>
-          <p className="rx-audience"><strong>A good fit for</strong>{s.audience}</p>
-        </section>
-        <section className="rx-assignment">
+        <ServiceStage stage="scope" id="scope">
+          <div className="rx-context">
+            <p className="rx-context-intro">{s.intro}</p>
+            <p className="rx-audience"><strong>A good fit for</strong>{s.audience}</p>
+          </div>
           <BriefHeading title="A clear assignment. A useful handoff." />
           <div className="rx-assignment-grid">
             <BriefList title="What we work on" items={s.work} />
             <BriefList title="What you receive" items={s.outputs} />
             <BriefList title="What to share first" items={s.inputs} />
           </div>
-        </section>
-        <section className="rx-review" id="workflow">
+        </ServiceStage>
+        <ServiceStage stage="workflow" id="workflow">
           <BriefHeading
             title="Make the work easy to follow."
             body="Set the standard together, inspect the first handoffs, and keep changes attached to the source record."
@@ -160,27 +153,20 @@ export function ServiceExperience({ s }: { s: Service }) {
               <ol className="growth-workflow-steps">{s.workflow.map((step) => <li key={step}>{step}</li>)}</ol>
             </div>
           </div>
-          <div className="rx-boundaries">
-            <h3>Decisions stay with your team.</h3>
-            <List items={s.boundaries} />
-          </div>
-        </section>
+        </ServiceStage>
         <OperatingNotes slug={s.slug} className="growth-reading-example" />
-        <ServiceDepth slug={s.slug} />
-        <section className="rx-use-cases">
-          <BriefHeading title="In the working day." />
-          <div className={`rx-example-list${s.scenarios.length === 1 ? ' rx-single-example' : ''}`}>
-            {s.scenarios.map((scenario) => <p key={scenario}>{scenario}</p>)}
-          </div>
-        </section>
-        {editorial && (
-          <section className="service-review-handoff growth-reading-handoff" id="review-handoff">
+        <ServiceStage stage="handoff" id="review-handoff" className="growth-reading-handoff">
+          {editorial && <>
             <h2>{editorial[1]}</h2>
             <p>{editorial[2]}</p>
             <Action>Discuss your handoff</Action>
-          </section>
-        )}
-        <section className="rx-detail-faq" id="service-questions">
+          </>}
+          <div className="rx-boundaries">
+            {editorial ? <h3>Decisions stay with your team.</h3> : <h2>Decisions stay with your team.</h2>}
+            <List items={s.boundaries} />
+          </div>
+        </ServiceStage>
+        <ServiceStage stage="faq" className="rx-detail-faq" id="service-questions">
           <BriefHeading title="Before we begin." />
           <div>
             {s.faqs.map(({ question, answer }) => (
@@ -189,6 +175,13 @@ export function ServiceExperience({ s }: { s: Service }) {
                 <p>{answer}</p>
               </details>
             ))}
+          </div>
+        </ServiceStage>
+        <ServiceDepth slug={s.slug} />
+        <section className="rx-use-cases">
+          <BriefHeading title="In the working day." />
+          <div className={`rx-example-list${s.scenarios.length === 1 ? ' rx-single-example' : ''}`}>
+            {s.scenarios.map((scenario) => <p key={scenario}>{scenario}</p>)}
           </div>
         </section>
         <section className="rx-related">
@@ -206,10 +199,10 @@ export function ServiceExperience({ s }: { s: Service }) {
             ))}
           </div>
         </section>
-        <section className="growth-reading-next">
+        <ServiceStage stage="contact" className="growth-reading-next">
           <h2>Plan your first assignment</h2>
           <Action>Discuss this service</Action>
-        </section>
+        </ServiceStage>
       </ServiceReadingLayout>
     </Wrap>
   );

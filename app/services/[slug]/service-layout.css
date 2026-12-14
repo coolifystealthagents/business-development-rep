@@ -540,3 +540,67 @@ main .growth-reading-content > :is(.confirmed-faq, .rx-detail-faq) {
     scroll-margin-top: 3.5rem;
   }
 }
+
+/* Original and specialist services both use the Market Research layout. */
+.confirmed-offering.growth-service-page {
+  width: 100%;
+}
+
+.growth-service-page > .growth-reading-layout {
+  width: min(91%, 1360px);
+}
+
+[data-unified-service-intro] .nx-photo {
+  position: relative;
+}
+
+main .growth-reading-content > :is([data-service-stage="scope"], [data-service-stage="workflow"]) {
+  padding: clamp(1.15rem, 3vw, 2.75rem);
+  border: 1px solid var(--growth-rule);
+  border-radius: .65rem;
+  background: var(--growth-paper);
+  color: var(--growth-ink);
+}
+
+main .growth-reading-content > [data-service-stage="workflow"] {
+  background: #fff;
+}
+
+.growth-reading-content [data-service-stage] > :is(h2, .rx-brief-heading h2) {
+  margin-top: 0;
+}
+
+.growth-reading-content [data-service-stage="scope"] > .rx-context {
+  padding: 0;
+  margin: 0 0 1.5rem;
+}
+
+.growth-reading-content [data-service-stage="handoff"] > .rx-boundaries {
+  padding: 0;
+  margin: 1.25rem 0 0;
+  background: transparent;
+  color: inherit;
+}
+
+.growth-reading-content [data-service-stage="faq"] h2 {
+  text-align: center;
+}
+
+@media (min-width: 861px) {
+  main [data-unified-service-intro][data-long-title] .service-layout-title h1 {
+    font-size: clamp(1.85rem, 3.35vw, 3.15rem) !important;
+    max-width: 24ch;
+  }
+}
+
+@media (max-width: 860px) {
+  main [data-unified-service-intro] .rx-detail-heading:has(> .service-layout-title) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "title" "brief" "media";
+  }
+
+  main [data-unified-service-intro] .service-layout-title h1 {
+    font-size: clamp(1.55rem, 6.6vw, 2.9rem) !important;
+    max-width: 100%;
+  }
+}

@@ -1,4 +1,4 @@
-import { ServiceReadingLayout } from './service-reading-layout';
+import { ServiceIntro, ServiceReadingLayout, ServiceStage } from './service-reading-layout';
 import Image from 'next/image';
 import Link from 'next/link';
 import data from './confirmed-offerings.json';
@@ -58,35 +58,38 @@ export function ConfirmedDirectory() {
 }
 
 export function ConfirmedOffering({ offering }: { offering: Offering }) {
-  return <article className="confirmed-offering">
-    <header className="confirmed-hero">
-      <div className="service-layout-title" data-service-masthead="brief-and-photo">
-        <Link href="/services#additional-services">All services</Link>
-        <h1>{offering.editorial?.heading ?? offering.title}</h1>
-      </div>
-      <div>
-        <p>{offering.deliverable}</p>
-        <Link className="confirmed-action" href="/contact-us">Discuss this workflow</Link>
-      </div>
-      <figure><Image src={offering.photo} alt={offering.alt} fill priority sizes="(max-width: 800px) 90vw, 46vw" /></figure>
-    </header>
+  return <article className="confirmed-offering growth-service-page">
+    <ServiceIntro
+      title={offering.editorial?.heading ?? offering.title}
+      description={offering.deliverable}
+      directoryLink={<Link className="nx-back" href="/services#additional-services">All services</Link>}
+      image={<figure className="nx-photo"><Image src={offering.photo} alt={offering.alt} fill priority sizes="(max-width: 800px) 90vw, 46vw" /></figure>}
+      actions={<>
+        <Link className="nx-button" href="/contact-us">Discuss this workflow</Link>
+        <Link className="nx-button nx-quiet" href="#offering-scope">Read the working brief</Link>
+      </>}
+    />
     <ServiceReadingLayout sections={[
       ['offering-scope', 'Scope'],
-      ['offering-example', 'Example'],
-      ['offering-handoff', 'Handoff'],
+      ['offering-workflow', 'Workflow'],
+      ['offering-example', 'Worked example'],
+      ['offering-handoff', 'Owner handoff'],
       ['offering-faq', 'FAQ'],
     ]}>
-      <section id="offering-scope" className="confirmed-band">
+      <ServiceStage stage="scope" id="offering-scope">
         <h2>Work within the agreed scope</h2>
-        <ol>{offering.workflow.map((step) => <li key={step}>{step}</li>)}</ol>
         {offering.editorial?.sections.slice(0, 2).map((section) => (
           <div key={section.heading}>
             <h3>{section.heading}</h3>
             {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           </div>
         ))}
-      </section>
-      <section id="offering-example" className="confirmed-band confirmed-example growth-reading-example">
+      </ServiceStage>
+      <ServiceStage stage="workflow" id="offering-workflow">
+        <h2>How the role gets started</h2>
+        <ol className="growth-workflow-steps">{offering.workflow.map((step) => <li key={step}>{step}</li>)}</ol>
+      </ServiceStage>
+      <ServiceStage stage="example" id="offering-example" className="growth-reading-example">
         <h2>How a real exception reaches the right owner</h2><p>{offering.example}</p>
         {offering.editorial?.sections.slice(2).map((section) => (
           <div key={section.heading}>
@@ -94,22 +97,22 @@ export function ConfirmedOffering({ offering }: { offering: Offering }) {
             {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           </div>
         ))}
-      </section>
-      <section id="offering-handoff" className="confirmed-band growth-reading-handoff">
+      </ServiceStage>
+      <ServiceStage stage="handoff" id="offering-handoff" className="growth-reading-handoff">
         <h2>The handoff your team can review</h2><p>{offering.deliverable}</p><h3>Who owns the decision</h3><p>{offering.owner}</p>
-      </section>
-      <ScopeExample id={offering.editorial?.heading ?? offering.title} />
-      <section id="offering-faq" className="confirmed-band confirmed-faq">
+      </ServiceStage>
+      <ServiceStage stage="faq" id="offering-faq" className="rx-detail-faq">
         <h2>Questions before starting</h2>
         <details><summary>What should be included in the first example?</summary><p>{offering.deliverable} Use fictional or redacted records when scoping the work.</p></details>
         <details><summary>Where do exceptions go?</summary><p>{offering.owner}</p></details>
         {offering.editorial?.questions.map(({ question, answer }) => (
           <details key={question}><summary>{question}</summary><p>{answer}</p></details>
         ))}
-      </section>
-      <footer className="confirmed-band confirmed-close growth-reading-next">
+      </ServiceStage>
+      <ScopeExample id={offering.editorial?.heading ?? offering.title} />
+      <ServiceStage stage="contact" as="footer" className="growth-reading-next">
         <h2>Plan the first handoff</h2><p>Bring a representative task, its approved source and the name of the reviewer.</p><Link className="confirmed-action" href="/contact-us">Schedule a consultation</Link>
-      </footer>
+      </ServiceStage>
     </ServiceReadingLayout>
   </article>;
 }
