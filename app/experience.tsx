@@ -1,3 +1,4 @@
+import { ServiceReadingLayout, type ReadingSection } from './services/service-reading-layout';
 import { OperatingNotes } from "./services/OperatingNotes";
 import { ConfirmedDirectory } from './services/confirmed-offerings';
 import { serviceEditorial } from './services/editorial';
@@ -94,5 +95,122 @@ function RevisedStory(){return <section className="rx-home-story"><div className
 export function HomeExperience(){return d.theme==='education'?<Wrap><Hero/><Catalog/><HomeDepth/><Story/><Handoff/><Reviews/><Reading/><FAQ/></Wrap>:<Wrap className="rx-home"><RevisedHero/><RevisedCatalog/><HomeDepth/><RevisedStory/><Reviews/><Handoff/><Reading/><FAQ/></Wrap>}
 function BriefHeading({label,title,body}:{label?:string;title:string;body?:string}){return <div className="rx-brief-heading">{label&&<p className="nx-label">{label}</p>}<h2>{title}</h2>{body&&<p>{body}</p>}</div>}
 function BriefList({title,items}:{title:string;items:string[]}){return <div className="rx-brief-list"><h3>{title}</h3><List items={items}/></div>}
-export function ServiceExperience({s}:{s:Service}){const editorial=serviceEditorial[s.slug];return <Wrap className="rx-detail"><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({'@context':'https://schema.org','@type':'Service',name:s.title,description:s.description,url:'https://'+d.domain+'/services/'+s.slug,provider:{'@type':'Organization',name:d.brand}}).replace(/</g,'\\u003c')}}/><header className="nx-wrap rx-detail-hero"><a className="nx-back" href="/services">← All services</a><div className="rx-detail-heading"><div className="service-layout-title" data-service-masthead="brief-and-photo"><p className="nx-label">{d.brand}</p><h1>{editorial?.[0] ?? s.title}</h1></div><div><p className="nx-lead">{s.description}</p><div className="nx-actions"><Action>Discuss this service</Action><Action href="#scope" quiet>Read the working brief</Action></div></div><Photo src={s.image} alt={s.alt} priority/></div></header><nav className="nx-wrap service-reading-nav" aria-label="On this page"><a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#working-example">Worked example</a>{editorial && <a href="#review-handoff">Owner handoff</a>}<a href="#service-questions">FAQ</a></nav><section className="nx-wrap rx-context" id="scope"><p className="rx-context-intro">{s.intro}</p><p className="rx-audience"><strong>A good fit for</strong>{s.audience}</p></section><section className="rx-assignment"><div className="nx-wrap"><BriefHeading title={d.theme==='growth'?'A clear assignment. A useful handoff.':d.theme==='success'?'The details, taken care of.':'What the role looks after.'}/><div className="rx-assignment-grid"><BriefList title="What we work on" items={s.work}/><BriefList title="What you receive" items={s.outputs}/><BriefList title="What to share first" items={s.inputs}/></div></div></section><section className="nx-wrap rx-review" id="workflow"><BriefHeading title={d.theme==='education'?'A process your team can follow.':d.theme==='success'?'A reliable rhythm behind the relationship.':'Make the work easy to follow.'} body="Set the standard together, inspect the first handoffs, and keep changes attached to the source record."/><div className="rx-review-grid"><BriefList title="How we check the work" items={s.controls}/><BriefList title="How the role gets started" items={s.workflow}/></div><div className="rx-boundaries"><h3>Decisions stay with your team.</h3><List items={s.boundaries}/></div></section><ServiceDepth slug={s.slug}/><section className="rx-use-cases"><div className="nx-wrap"><BriefHeading title={d.theme==='education'?'In the school day.':d.theme==='success'?'In the customer team’s day.':'In the working day.'}/><div className={'rx-example-list '+(s.scenarios.length===1?'rx-single-example':'')}>{s.scenarios.map((x,i)=><p key={i}>{x}</p>)}</div></div></section>{editorial && <section className="nx-wrap service-review-handoff" id="review-handoff"><h2>{editorial[1]}</h2><p>{editorial[2]}</p><Action>Discuss your handoff</Action></section>}<OperatingNotes slug={s.slug} className="nx-wrap service-review-handoff" />
-<section className="nx-wrap rx-detail-faq" id="service-questions"><BriefHeading title="Before we begin."/><div>{s.faqs.map(x=><details key={x.question}><summary>{x.question}</summary><p>{x.answer}</p></details>)}</div></section><section className="nx-wrap rx-related"><BriefHeading title="Connect the next piece."/><div>{d.services.filter(x=>x.slug!==s.slug).slice(0,3).map(x=><a key={x.slug} href={'/services/'+x.slug}><img src={x.image} alt={x.alt} width="1100" height="735" loading="lazy"/><span><strong>{x.title}</strong><small>{x.description}</small><span className="nx-text-link">Explore this service ↗</span></span></a>)}</div></section></Wrap>}
+export function ServiceExperience({ s }: { s: Service }) {
+  const editorial = serviceEditorial[s.slug];
+  const sections: ReadingSection[] = [
+    ['scope', 'Scope'],
+    ['workflow', 'Workflow'],
+    ['working-example', 'Worked example'],
+  ];
+  if (editorial) sections.push(['review-handoff', 'Owner handoff']);
+  sections.push(['service-questions', 'FAQ']);
+
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: s.title,
+    description: s.description,
+    url: `https://${d.domain}/services/${s.slug}`,
+    provider: { '@type': 'Organization', name: d.brand },
+  };
+
+  return (
+    <Wrap className="rx-detail">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
+      <header className="nx-wrap rx-detail-hero">
+        <a className="nx-back" href="/services">← All services</a>
+        <div className="rx-detail-heading">
+          <div className="service-layout-title" data-service-masthead="brief-and-photo">
+            <p className="nx-label">{d.brand}</p>
+            <h1>{editorial?.[0] ?? s.title}</h1>
+          </div>
+          <div>
+            <p className="nx-lead">{s.description}</p>
+            <div className="nx-actions">
+              <Action>Discuss this service</Action>
+              <Action href="#scope" quiet>Read the working brief</Action>
+            </div>
+          </div>
+          <Photo src={s.image} alt={s.alt} priority />
+        </div>
+      </header>
+
+      <ServiceReadingLayout sections={sections}>
+        <section className="rx-context" id="scope">
+          <p className="rx-context-intro">{s.intro}</p>
+          <p className="rx-audience"><strong>A good fit for</strong>{s.audience}</p>
+        </section>
+        <section className="rx-assignment">
+          <BriefHeading title="A clear assignment. A useful handoff." />
+          <div className="rx-assignment-grid">
+            <BriefList title="What we work on" items={s.work} />
+            <BriefList title="What you receive" items={s.outputs} />
+            <BriefList title="What to share first" items={s.inputs} />
+          </div>
+        </section>
+        <section className="rx-review" id="workflow">
+          <BriefHeading
+            title="Make the work easy to follow."
+            body="Set the standard together, inspect the first handoffs, and keep changes attached to the source record."
+          />
+          <div className="rx-review-grid">
+            <BriefList title="How we check the work" items={s.controls} />
+            <div className="rx-brief-list">
+              <h3>How the role gets started</h3>
+              <ol className="growth-workflow-steps">{s.workflow.map((step) => <li key={step}>{step}</li>)}</ol>
+            </div>
+          </div>
+          <div className="rx-boundaries">
+            <h3>Decisions stay with your team.</h3>
+            <List items={s.boundaries} />
+          </div>
+        </section>
+        <OperatingNotes slug={s.slug} className="growth-reading-example" />
+        <ServiceDepth slug={s.slug} />
+        <section className="rx-use-cases">
+          <BriefHeading title="In the working day." />
+          <div className={`rx-example-list${s.scenarios.length === 1 ? ' rx-single-example' : ''}`}>
+            {s.scenarios.map((scenario) => <p key={scenario}>{scenario}</p>)}
+          </div>
+        </section>
+        {editorial && (
+          <section className="service-review-handoff growth-reading-handoff" id="review-handoff">
+            <h2>{editorial[1]}</h2>
+            <p>{editorial[2]}</p>
+            <Action>Discuss your handoff</Action>
+          </section>
+        )}
+        <section className="rx-detail-faq" id="service-questions">
+          <BriefHeading title="Before we begin." />
+          <div>
+            {s.faqs.map(({ question, answer }) => (
+              <details key={question}>
+                <summary>{question}</summary>
+                <p>{answer}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+        <section className="rx-related">
+          <BriefHeading title="Connect the next piece." />
+          <div>
+            {d.services.filter((related) => related.slug !== s.slug).slice(0, 3).map((related) => (
+              <a key={related.slug} href={`/services/${related.slug}`}>
+                <img src={related.image} alt={related.alt} width="1100" height="735" loading="lazy" />
+                <span>
+                  <strong>{related.title}</strong>
+                  <small>{related.description}</small>
+                  <span className="nx-text-link">Explore this service ↗</span>
+                </span>
+              </a>
+            ))}
+          </div>
+        </section>
+        <section className="growth-reading-next">
+          <h2>Plan your first assignment</h2>
+          <Action>Discuss this service</Action>
+        </section>
+      </ServiceReadingLayout>
+    </Wrap>
+  );
+}
