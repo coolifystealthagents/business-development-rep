@@ -6,7 +6,14 @@
       "Give the account owner a short list of likely stakeholders, locations, and unverified assumptions. Keep the mapping date beside each source. If an introduction is offered, note which decision the contact can help with so the seller can plan the conversation."
     ],
     "question": "How are conflicting titles handled?",
-    "answer": "Keep both source references with their dates, then ask the account owner to verify the person’s current role before relying on it."
+    "answer": "Keep both source references with their dates, then ask the account owner to verify the person’s current role before relying on it.",
+    "followThrough": {
+      "heading": "Show buying roles when a reorganization changes the account",
+      "paragraphs": [
+        "When two operating groups are combined, compare the approved hierarchy and latest confirmed responsibilities before updating decision-role assumptions.",
+        "Keep former links and new evidence dated in the account map. Flag the roles still unconfirmed so the account owner can validate them in conversation."
+      ]
+    }
   },
   "crm-opportunity-support": {
     "heading": "Work through an opportunity with duplicate activity",
@@ -15,7 +22,14 @@
       "The owner decides whether there are two buying motions or one record to consolidate. Prepare the ownership and follow-up updates after that decision. The next pipeline review should show one accountable seller and a current next action for each genuine opportunity."
     ],
     "question": "What evidence supports a proposed stage update?",
-    "answer": "Attach the relevant buyer action, note its date, and identify the stage requirement it appears to satisfy for the owner’s review."
+    "answer": "Attach the relevant buyer action, note its date, and identify the stage requirement it appears to satisfy for the owner’s review.",
+    "followThrough": {
+      "heading": "Keep two opportunities separate when the buying need differs",
+      "paragraphs": [
+        "A buyer opens a second conversation about another division. Check the purchasing context and account hierarchy before proposing a relationship between the opportunity records.",
+        "Give the sales owner the activity history and assigned next steps for both. Record the approved decision if the owner consolidates or keeps the records separate."
+      ]
+    }
   },
   "lead-qualification-support": {
     "heading": "Turn a partly qualified inquiry into a useful handoff",
@@ -24,7 +38,14 @@
       "Send a concise summary with account fit, the buyer’s stated need, the contact’s role, and the agreed follow-up. When the evidence is still incomplete, use the designated status and next review date so the lead stays findable."
     ],
     "question": "Who makes the final qualification decision?",
-    "answer": "The sales owner reviews the evidence against the agreed criteria and confirms the next stage or disposition."
+    "answer": "The sales owner reviews the evidence against the agreed criteria and confirms the next stage or disposition.",
+    "followThrough": {
+      "heading": "Show the criteria confirmed before handoff",
+      "paragraphs": [
+        "A lead names a project but cannot confirm who approves budget. Mark the confirmed need, timing and next conversation, and leave budget authority open.",
+        "Give the receiving seller the evidence behind each criterion and a short follow-up question. The sales owner determines the qualification status and next stage."
+      ]
+    }
   },
   "market-research": {
     "heading": "Record the evidence behind a segment recommendation",
@@ -33,7 +54,14 @@
       "The deliverable gives the growth owner a short segment comparison, source links and dates, and a proposed question for testing in outreach. When a source is old, note the date beside the claim so a reviewer can weigh it alongside newer examples."
     ],
     "question": "How do you handle weak evidence from a small sample?",
-    "answer": "Name the limits of the sample and suggest which accounts or sources would help the owner validate the pattern before making a broad decision."
+    "answer": "Name the limits of the sample and suggest which accounts or sources would help the owner validate the pattern before making a broad decision.",
+    "followThrough": {
+      "heading": "Test whether a trend holds across close comparators",
+      "paragraphs": [
+        "A signal appears repeatedly in one regional segment. Compare it with another similar segment using matching sample periods and the same source types, and capture any known differences in scope.",
+        "Present what the evidence shows, what remains an assumption and which question to test with buyers. Keep sources and dates visible so the growth owner can revisit the brief."
+      ]
+    }
   },
   "meeting-coordination": {
     "heading": "Make a rescheduled discovery call worth keeping",
@@ -42,7 +70,14 @@
       "Place the previous conversation, open buyer questions, and requested preparation in one brief. Afterward, record the outcome and next action in the CRM. The seller owns any commitments made in the conversation and confirms who should receive the recap."
     ],
     "question": "When should an invitation stay tentative?",
-    "answer": "Use a tentative hold while required attendees or the meeting owner are confirming, and give the hold an expiry so the calendar stays usable."
+    "answer": "Use a tentative hold while required attendees or the meeting owner are confirming, and give the hold an expiry so the calendar stays usable.",
+    "followThrough": {
+      "heading": "Confirm the receiving owner after a meeting moves",
+      "paragraphs": [
+        "A buyer moves the meeting and adds someone with a different role. Confirm local times, update the official invitation and ask the seller what preparation changes with the attendee list.",
+        "Return the current agenda, confirmed attendees and due preparation. Record who will send the recap and where the agreed next steps should appear."
+      ]
+    }
   },
   "outreach-operations": {
     "heading": "Pause overlapping outreach before it reaches the same account",
@@ -51,7 +86,14 @@
       "Send the owner the active records, the relevant reply history, and any scheduled messages in question. Record the approved decision in the work queue. At the next status check, confirm that the sequence and CRM reflect the same outcome."
     ],
     "question": "How is an opt-out carried through?",
-    "answer": "Record it using the approved suppression controls and verify the contact’s status across the relevant campaign list and sending system."
+    "answer": "Record it using the approved suppression controls and verify the contact’s status across the relevant campaign list and sending system.",
+    "followThrough": {
+      "heading": "Review an active conversation before starting another sequence",
+      "paragraphs": [
+        "Two campaign lists include different contacts at the same company while a sales rep has a reply in progress. Check ownership and approved suppressions before scheduling new messages.",
+        "Return the approved disposition and open owner question in the outreach record. Verify queued messages reflect the decision."
+      ]
+    }
   },
   "partnership-research": {
     "heading": "Build a shortlist around a specific joint opportunity",
@@ -60,7 +102,14 @@
       "Deliver a shortlist with evidence, the possible joint activity, and a first question for each conversation. The partnership owner chooses candidates and handles terms. Keep assumptions about reach or exclusivity visible as items to validate."
     ],
     "question": "What makes a candidate ready for an introduction?",
-    "answer": "The owner should have an identified contact route, a credible shared use case, and enough evidence to explain why the conversation is timely."
+    "answer": "The owner should have an identified contact route, a credible shared use case, and enough evidence to explain why the conversation is timely.",
+    "followThrough": {
+      "heading": "Distinguish public alignment from a confirmed partnership",
+      "paragraphs": [
+        "A prospective partner promotes a complementary service. Record the observable customer and delivery overlap, resource dates and questions about responsibilities still to ask.",
+        "Give the partnership owner a shortlist entry with a specific joint use case and an approved contact route. Keep commercial terms for the owner to explore."
+      ]
+    }
   },
   "pipeline-reporting-support": {
     "heading": "Explain movement between two pipeline reviews",
@@ -69,6 +118,13 @@
       "Give leadership the dated export, a short movement summary, and a list of stale or incomplete records to review. The sales lead confirms the forecast treatment. Record the status fixes after review so the following report can explain their impact."
     ],
     "question": "How do you treat an item missing a close date?",
-    "answer": "List it in the data-quality queue with its owner. Apply the client’s agreed reporting rules and show how it was represented this week."
+    "answer": "List it in the data-quality queue with its owner. Apply the client’s agreed reporting rules and show how it was represented this week.",
+    "followThrough": {
+      "heading": "Explain movement without blending stage and amount changes",
+      "paragraphs": [
+        "A large opportunity moves forward and its amount is also revised. Record stage and amount movements separately using dated snapshots and the seller’s source context.",
+        "Give the sales lead a movement summary, open owner questions and corrected entries to inspect. Follow the team’s approved rules for forecast reporting."
+      ]
+    }
   }
 }

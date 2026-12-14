@@ -35,6 +35,13 @@
             "A reseller covers the right accounts but already represents a competing offer. Record the conflict and request a channel-owner decision before advancing the candidate.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
           ]
+        },
+        {
+          "heading": "Keep partner interest separate from partner eligibility",
+          "paragraphs": [
+            "A candidate agrees to talk but serves a market outside the first recruitment wave. Capture the stated interest, evidence of fit and the criteria the partner owner still needs to confirm.",
+            "Give the program owner a shortlist with source dates and a proposed meeting objective. Keep terms and onboarding decisions with the authorized owner."
+          ]
         }
       ],
       "questions": [
@@ -80,6 +87,13 @@
           "paragraphs": [
             "A prospect asks which terms apply through a particular reseller. Capture the question and route it through the partner owner before confirming any commitment.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        },
+        {
+          "heading": "Carry the partner’s ownership into the callback",
+          "paragraphs": [
+            "A lead from a partner requests a callback after a discovery call. Confirm the partner attribution and existing owner before scheduling follow-up.",
+            "Give the receiving rep the last confirmed buyer question, partner context and next contact window. Let the partner lead decide on any overlapping outreach."
           ]
         }
       ],
@@ -127,6 +141,13 @@
             "An increase in rejections appears after a new segment is introduced. Separate campaign and domain effects and return the evidence for the owner's decision.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
           ]
+        },
+        {
+          "heading": "Report a delivery problem by approved sending segment",
+          "paragraphs": [
+            "When delivery reports change after a list refresh, compare affected campaign segments, mailbox responses and recent approved changes. Record which evidence points to list quality or configuration review.",
+            "Give the sending owner the relevant dates, approved settings source and affected messages. The account owner approves changes to configuration and outreach policy."
+          ]
         }
       ],
       "questions": [
@@ -172,6 +193,13 @@
           "paragraphs": [
             "A prospect accepts but asks to include procurement and switch times. Confirm availability and required attendee details before sending the revised invitation.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        },
+        {
+          "heading": "Confirm that the meeting meets agreed criteria",
+          "paragraphs": [
+            "A contact accepts a meeting and asks to bring another department. Record the meeting purpose, attendees and what the seller still needs to learn, using the agreed qualification fields.",
+            "Give the seller a confirmed time, approved notes and the agreed follow-up owner. If attendance changes, update the original booking and the CRM together."
           ]
         }
       ],
@@ -219,6 +247,13 @@
             "A caller agrees to speak with sales while the designated rep is unavailable. Confirm the approved callback arrangement and retain the reason and context.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
           ]
+        },
+        {
+          "heading": "Pass the confirmed buyer context with the call",
+          "paragraphs": [
+            "A prospect is ready to speak with sales immediately. Confirm the receiving rep can accept the call and share the approved reason, timing and eligibility information before transfer.",
+            "Record the completed transfer or agreed callback on the lead. The seller receives the same stated objective and owns commitments made afterward."
+          ]
         }
       ],
       "questions": [
@@ -264,6 +299,13 @@
           "paragraphs": [
             "Two directory records conflict over a prospect's current employer. Mark the person for review and exclude the uncertain record from a send-ready export.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        },
+        {
+          "heading": "Check account and contact evidence together",
+          "paragraphs": [
+            "A contact belongs to a company that fits the segment but works outside the approved geography. Document the account match and contact mismatch as separate fields.",
+            "Return accepted and review-needed contacts with source dates and reasons. The campaign owner confirms which records are eligible for use."
           ]
         }
       ],
@@ -311,6 +353,13 @@
             "A test caller gets a contract question the script cannot support. Add a clear transfer line and review it with the account owner before release.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
           ]
+        },
+        {
+          "heading": "Write a call branch for a real buyer objection",
+          "paragraphs": [
+            "Use an approved conversation where the buyer asks who owns implementation. Draft a short answer grounded in the company’s confirmed delivery scope and route unresolved questions to the seller.",
+            "Test the wording in a role-play and collect the response that prompted escalation. The sales lead approves the final wording and where it belongs in the script."
+          ]
         }
       ],
       "questions": [
@@ -356,6 +405,13 @@
           "paragraphs": [
             "A partner asks for campaign materials before the agreement is complete. Prepare the versioned materials and leave release pending with the channel owner.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        },
+        {
+          "heading": "Make the first partner handoff complete enough to use",
+          "paragraphs": [
+            "A partner has signed the approved program documents but has yet to define campaign ownership. Track the approved materials, access requested and names needed for launch.",
+            "Give the channel lead a readiness checklist with open items and review dates. Finance and legal owners confirm terms and any restricted access."
           ]
         }
       ],
@@ -403,6 +459,13 @@
             "A respondent is interested but owns a different region than the one being targeted. Record the evidence and ask the routing owner where the lead belongs.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
           ]
+        },
+        {
+          "heading": "Separate pipeline outcomes from outreach activity",
+          "paragraphs": [
+            "A week includes many replies but several prospects ask for a later conversation. Group replies by approved outcome and check which meetings actually meet handoff criteria.",
+            "Give the SDR manager the dated summary with next steps and owners. Keep unconfirmed conversations visible without counting them as accepted meetings."
+          ]
         }
       ],
       "questions": [
@@ -448,6 +511,13 @@
           "paragraphs": [
             "A rep has conflicting notes for a follow-up and no confirmed next date. Preserve both records and ask the opportunity owner before sending anything.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        },
+        {
+          "heading": "Start the role with one visible sales queue",
+          "paragraphs": [
+            "Use a sample from prospect research or CRM follow-up to agree which work the assistant owns and which decisions belong to a seller. Check which systems the assignment actually needs.",
+            "Return the approved role scope, accepted examples and review cadence. Flag any work blocked by authority or access before extending the assignment."
           ]
         }
       ],
@@ -495,6 +565,13 @@
             "A demo request matches an open opportunity but lists a new contact. Alert the account owner and keep the form evidence linked to the right account.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
           ]
+        },
+        {
+          "heading": "Avoid losing a new inquiry in an existing account thread",
+          "paragraphs": [
+            "A new buyer at an existing customer submits a request. Verify the account match, note how the request differs from ongoing work and decide with the seller which record should receive it.",
+            "Return the original inquiry and named next owner, along with what is still unconfirmed. Log follow-up under the approved CRM status."
+          ]
         }
       ],
       "questions": [
@@ -540,6 +617,13 @@
           "paragraphs": [
             "Two providers market a monthly price, but one requires an annual commitment. Record both terms so the pricing owner can compare on a consistent basis.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        },
+        {
+          "heading": "Compare public prices under equivalent terms",
+          "paragraphs": [
+            "One competitor publishes a monthly price while another lists an annual commitment and a setup fee. Record each source date, package and included units before making the comparison.",
+            "Deliver a normalized view with assumptions and pricing that still requires confirmation. Keep the company’s pricing decision with its commercial owner."
           ]
         }
       ],
@@ -587,6 +671,13 @@
             "A reference to a prospect's growth plan is only supported by an old interview. Use the dated source as context and ask the owner before making it a current claim.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
           ]
+        },
+        {
+          "heading": "Give account-specific copy one factual anchor",
+          "paragraphs": [
+            "Start with a publicly documented initiative or a confirmed conversation note and connect it to the intended buyer’s role. Keep claims and timing tied to the source as the draft is reviewed.",
+            "Deliver the draft with its source and suggested follow-up question. The account owner confirms the fit and approves language before outreach."
+          ]
         }
       ],
       "questions": [
@@ -632,6 +723,13 @@
           "paragraphs": [
             "A company meets size requirements as a group but the buying unit is a smaller subsidiary. Document the relationship and route fit for review.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        },
+        {
+          "heading": "Give each target account an inclusion reason",
+          "paragraphs": [
+            "A new territory list mixes strong-fit accounts and companies with only a loose industry match. Capture the approved criteria, source date and decision field for each borderline account.",
+            "Return a prioritized list with evidence and questions for the sales owner. Keep approved exclusions with the review so the next export follows the same rules."
           ]
         }
       ],
@@ -679,6 +777,13 @@
             "Several people from a company interact with a campaign but the account association is uncertain. Mark it as an apparent signal and ask the account lead to review.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
           ]
+        },
+        {
+          "heading": "Distinguish new buyer activity from an old task",
+          "paragraphs": [
+            "A contact opens a shared resource while a seller already has an outstanding follow-up. Record the interaction date, source and account owner without treating it as a new buying commitment.",
+            "Give the seller a concise engagement note and the active next step. Check whether the event changes the follow-up plan at the agreed review."
+          ]
         }
       ],
       "questions": [
@@ -723,6 +828,13 @@
           "paragraphs": [
             "A named account submits two demo forms after local coverage ends. Both events identify the same contact. The support workflow links the forms to one record, preserves both timestamps, and shows the next staffed owner. The backup path is used only when the approved rule calls for it. The rep sees the current account owner and knows who to involve before making a promise.",
             "The handoff includes the alert log, acknowledgement status, original source reference, and an exception list. The sales operations owner approves routing changes, channel permissions, and response expectations."
+          ]
+        },
+        {
+          "heading": "Test an alert with a missing owner",
+          "paragraphs": [
+            "A high-priority lead has no assigned rep when the rule fires. Check whether the approved fallback recipient receives the right account context and whether the CRM records the action.",
+            "Return tested inputs and delivery outcomes, including duplicates. The sales owner confirms escalation timing and coverage before the rule goes live."
           ]
         }
       ],
@@ -774,6 +886,13 @@
             "A submitted lead has a past customer record and two possible territories. Capture who determines ownership and how the lead stays visible until accepted.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
           ]
+        },
+        {
+          "heading": "Document the return path when a handoff misses a requirement",
+          "paragraphs": [
+            "Review an example where a seller returned a lead for a missing buyer role. Record the required field, where the intake owner finds it and how the returned case is updated.",
+            "Test the draft with one accepted and one returned lead. Give the sales lead the checklist, responsible roles and version date for approval."
+          ]
         }
       ],
       "questions": [
@@ -821,6 +940,13 @@
             "A partner wants to change an offer in a joint campaign. Keep the draft separate while the commercial owner confirms the applicable terms.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
           ]
+        },
+        {
+          "heading": "Approve partner material before duplicating it across channels",
+          "paragraphs": [
+            "A partner asks to reuse a presentation for a joint event. Identify the version authorized for distribution and flag quotes, claims or logos that still need approval.",
+            "Keep a short distribution record for the approved asset, audience and event date. Give both partner owners a follow-up item for any unresolved approval."
+          ]
         }
       ],
       "questions": [
@@ -866,6 +992,13 @@
           "paragraphs": [
             "A caller requests a salesperson but has an unresolved support case. Keep both reasons visible and route each to its responsible team.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        },
+        {
+          "heading": "Preserve the qualification question through a transfer",
+          "paragraphs": [
+            "A caller asks for pricing and mentions a delivery deadline. Capture the approved details, note the stated timing and explain what the receiving rep needs to verify.",
+            "Keep the caller’s promised follow-up and transfer status visible in the record. The seller owns any commitments about price or delivery."
           ]
         }
       ],
@@ -913,6 +1046,13 @@
             "A team reports weak follow-up but reps receive incomplete account notes. Address the evidence and ownership gap before proposing an additional training step.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
           ]
+        },
+        {
+          "heading": "Connect a new playbook step to observable seller behavior",
+          "paragraphs": [
+            "A team wants to improve handoffs without adding a new meeting. Compare approved examples of accepted and returned leads and identify the one step that would prevent repeated gaps.",
+            "Give the sales owner a draft checklist and a review method based on real handoffs. Confirm adoption and revision ownership before publishing the procedure."
+          ]
         }
       ],
       "questions": [
@@ -958,6 +1098,13 @@
           "paragraphs": [
             "An attendee submits a general question and asks for a later commercial call. Keep the two requests separate and route each under the approved follow-up rules.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        },
+        {
+          "heading": "Assign event follow-up by conversation outcome",
+          "paragraphs": [
+            "An event list contains booked meetings, brief introductions and contacts who asked for materials. Apply the agreed disposition and note the next action each attendee accepted.",
+            "Return the event record with named follow-up owners, timing and unresolved questions. The seller approves the context used in outreach."
           ]
         }
       ],
@@ -1006,6 +1153,13 @@
             "A CRM note repeats a buyer's old objection after the account has changed leadership. Date the note and flag what needs reconfirming.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
           ]
+        },
+        {
+          "heading": "Put the decision question at the top of a sales brief",
+          "paragraphs": [
+            "A follow-up call is scheduled before the seller has reviewed the buyer’s last requested comparison. Summarize the pending question and distinguish it from background account research.",
+            "Return a short meeting brief with confirmed attendees, source notes and a proposed agenda. Give the seller unresolved questions in the order they matter to the conversation."
+          ]
         }
       ],
       "questions": [
@@ -1052,6 +1206,13 @@
             "A candidate matches industry and size but has no evidence of buying authority in the target location. Retain it as uncertain without changing the criteria.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
           ]
+        },
+        {
+          "heading": "Keep the reason for every prospect match",
+          "paragraphs": [
+            "A company fits the target size but its local division serves a different buyer. Document company fit and division fit separately and capture the current source evidence.",
+            "Return a reviewable prospect list with accepted criteria and unresolved questions. The sales owner approves whether to include borderline records."
+          ]
         }
       ],
       "questions": [
@@ -1096,6 +1257,13 @@
           "paragraphs": [
             "A prospect works at an organization that matches the approved segment and attended a webinar. They have not shared a project, timeline, or requirement. Keep the fit evidence and the activity visible, then route the prospect to the approved follow-up tier. If the prospect later requests a demo, update the record with the new signal and rerun the authorized decision rule.",
             "A review sheet can show fit evidence, intent facts, unknown values, decision rule version, disposition, and next owner. Any prediction about likelihood to close should be treated as an internal model requiring validation. Keep actual sales outcomes separate from the score."
+          ]
+        },
+        {
+          "heading": "Make a score change explainable to the seller",
+          "paragraphs": [
+            "A record’s score rises after an event sign-up, but the company’s target-fit field is incomplete. Compare the observed signal with the approved scoring rule and record the missing information.",
+            "Return the previous and current score, supporting events and any rule question. Have the program owner confirm score interpretation before it changes routing."
           ]
         }
       ],
@@ -1147,6 +1315,13 @@
             "A prospect is listed at a former branch and a current headquarters. Hold the entry until there is evidence of the relevant mailing address.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
           ]
+        },
+        {
+          "heading": "Review a location list before it is released",
+          "paragraphs": [
+            "Several contacts share a head-office address while the campaign targets regional branches. Check the approved location identifier and flag addresses without current supporting evidence.",
+            "Give the campaign owner the mailing list, returns-handling route and sample validation notes. Preserve the source date and any explicitly approved exclusions."
+          ]
         }
       ],
       "questions": [
@@ -1192,6 +1367,13 @@
           "paragraphs": [
             "Two speakers talk over one another when a commitment is discussed. Mark the passage uncertain and refer the reviewer to its timestamp.",
             "Keep the reason a record is held visible to the next owner. A blank next step and a deferred next step look similar in a spreadsheet, but they require different follow-up. Capture whether you are waiting for new evidence, permission to act, or a routing decision, and agree on when to revisit it."
+          ]
+        },
+        {
+          "heading": "Tie a tagged objection to the original conversation",
+          "paragraphs": [
+            "A buyer raises a concern early in a call and clarifies it later. Keep both timestamps and link the tag to the supporting excerpt under the approved privacy rules.",
+            "Give the seller a short summary of the objection and agreed follow-up. Mark unclear passages and leave interpretation of the buying decision with the sales owner."
           ]
         }
       ],
