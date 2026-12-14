@@ -153,3 +153,158 @@ main:has(.service-layout-title) ::selection {
     font-size: clamp(1.75rem, 7.1vw, 3.2rem);
   }
 }
+
+/* Service mastheads and section menus share the existing site's palette. */
+main:has([data-service-masthead]) {
+  --masthead-paper: #f1ebf8;
+  --masthead-ink: #27183d;
+  --masthead-accent: #d7f36e;
+}
+
+main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) {
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  grid-template-areas: "title media" "brief media";
+  align-items: stretch;
+  gap: clamp(.8rem, 1.6vw, 1.5rem);
+  padding-block: clamp(1.15rem, 2.8vw, 2.7rem);
+}
+
+main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > [data-service-masthead] {
+  grid-area: title;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 0;
+  padding: clamp(1.15rem, 3.4vw, 3.4rem);
+  border: 0;
+  border-radius: 0.55rem;
+  border-block-start: .32rem solid var(--masthead-accent);
+  color: #fff;
+  background: #27183d;
+}
+
+main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > [data-service-masthead] :is(h1, p, a, .dx-breadcrumb) {
+  color: inherit !important;
+}
+
+main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > [data-service-masthead] :is(p, a) {
+  opacity: 1;
+}
+
+main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > [data-service-masthead] h1 {
+  max-width: 21ch;
+  font-size: clamp(1.85rem, 4vw, 3.9rem) !important;
+  margin-block: .35em 0;
+  line-height: 1.06;
+  text-wrap: balance;
+}
+
+main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > [data-service-masthead] ::selection {
+  color: #27183d;
+  background: #fff;
+}
+
+main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > [data-service-masthead] + div {
+  grid-area: brief;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  padding: clamp(1.05rem, 2.8vw, 2.7rem);
+  border-radius: 0.55rem;
+  background: var(--masthead-paper);
+  color: var(--masthead-ink);
+}
+
+main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > [data-service-masthead] + div > p {
+  margin-block: 0 1rem;
+  color: inherit;
+}
+
+main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > [data-service-masthead] + div > a:first-of-type {
+  align-self: flex-start;
+  max-width: 100%;
+}
+
+main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > :is(figure, .nx-photo) {
+  grid-area: media;
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  min-height: 0;
+  margin: 0;
+  aspect-ratio: 4 / 3;
+  border-radius: 0.55rem;
+  overflow: hidden;
+}
+
+main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > :is(figure, .nx-photo) img {
+  object-fit: cover;
+}
+
+main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > :is(figure, .nx-photo):not(.rg-preview) > img {
+  width: 100%;
+  height: 100%;
+}
+
+main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > :is(figure, .nx-photo).rg-preview {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  aspect-ratio: auto;
+}
+
+main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > :is(figure, .nx-photo).rg-preview .rg-photo {
+  min-height: 0;
+  aspect-ratio: 16 / 10;
+}
+
+main :is(.service-reading-nav, .confirmed-jumps) {
+  background: var(--masthead-paper);
+  border: 1px solid color-mix(in srgb, var(--masthead-ink) 26%, transparent);
+  border-inline-start: 4px solid var(--masthead-accent);
+  border-radius: 0.55rem;
+  padding: .65rem clamp(.8rem, 2vw, 1.25rem);
+}
+
+main :is(.service-reading-nav, .confirmed-jumps) a {
+  color: var(--masthead-ink);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+main :is(.service-reading-nav, .confirmed-jumps) a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+
+@media (max-width: 760px) {
+  main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "title" "brief" "media";
+  }
+
+  main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > [data-service-masthead] {
+    padding: 1rem clamp(.85rem, 4vw, 1.5rem);
+  }
+
+  main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > [data-service-masthead] h1 {
+    font-size: clamp(1.55rem, 6.6vw, 2.9rem) !important;
+    max-width: 100%;
+  }
+
+  main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > [data-service-masthead] + div {
+    padding: 1rem;
+  }
+
+  main :is(.rx-detail-heading, .confirmed-hero):has(> [data-service-masthead]) > :is(figure, .nx-photo) {
+    aspect-ratio: 16 / 10;
+  }
+
+  main :is(.service-reading-nav, .confirmed-jumps) {
+    padding: .65rem .8rem;
+  }
+}
