@@ -5,11 +5,12 @@ type ServiceReview = {
   setup: string;
   fields: string[];
   review: string;
+  nextReview: string;
   question: string;
   answer: string;
 };
 
-const reviews: Readonly<Partial<Record<string, ServiceReview>>> = data;
+export const reviews: Readonly<Partial<Record<string, ServiceReview>>> = data;
 
 export function ServiceReviewPacket({ slug }: { slug: string }) {
   const review = reviews[slug];
@@ -32,6 +33,7 @@ export function ServiceReviewPacket({ slug }: { slug: string }) {
         <div className="growth-review-check">
           <h3>How to review the handoff</h3>
           <p>{review.review}</p>
+          <p data-redo-review="">{review.nextReview}</p>
         </div>
       </div>
     </section>

@@ -1,7 +1,8 @@
-import { ServiceReviewPacket, ServiceReviewQuestion } from './services/service-review-packet';
+import { reviews as serviceReviews, ServiceReviewPacket, ServiceReviewQuestion } from './services/service-review-packet';
 import { ServiceIntro, ServiceReadingLayout, ServiceStage } from './services/service-reading-layout';
 import { OperatingNotes } from "./services/OperatingNotes";
-import { ConfirmedDirectory } from './services/confirmed-offerings';
+import { ConfirmedDirectory, confirmedOfferings, type Offering } from './services/confirmed-offerings';
+import ScopeExample from './services/ScopeExample';
 import { serviceEditorial } from './services/editorial';
 import './services/service-directory.css';
 import {HomeDepth,ServiceDirectoryDepth,ServiceDepth} from './depth-sections';
@@ -96,8 +97,67 @@ function RevisedStory(){return <section className="rx-home-story"><div className
 export function HomeExperience(){return d.theme==='education'?<Wrap><Hero/><Catalog/><HomeDepth/><Story/><Handoff/><Reviews/><Reading/><FAQ/></Wrap>:<Wrap className="rx-home"><RevisedHero/><RevisedCatalog/><HomeDepth/><RevisedStory/><Reviews/><Handoff/><Reading/><FAQ/></Wrap>}
 function BriefHeading({label,title,body}:{label?:string;title:string;body?:string}){return <div className="rx-brief-heading">{label&&<p className="nx-label">{label}</p>}<h2>{title}</h2>{body&&<p>{body}</p>}</div>}
 function BriefList({title,items}:{title:string;items:string[]}){return <div className="rx-brief-list"><h3>{title}</h3><List items={items}/></div>}
-export function ServiceExperience({ s }: { s: Service }) {
+export function SpecialistExperience({ offering, slug }: { offering: Offering; slug: string }) {
+  const s: Service = {
+    slug,
+    title: offering.title,
+    description: offering.deliverable,
+    image: offering.photo,
+    alt: offering.alt,
+    position: '50% 50%',
+    intro: '',
+    audience: '',
+    work: [],
+    outputs: [offering.deliverable],
+    inputs: [],
+    controls: [offering.owner],
+    boundaries: [offering.owner],
+    workflow: offering.workflow,
+    scenarios: [offering.example],
+    faqs: [
+      { question: 'What should be included in the first example?', answer: offering.deliverable + ' Use fictional or redacted records when scoping the work.' },
+      { question: 'Where do exceptions go?', answer: offering.owner },
+      ...offering.editorial?.questions ?? [],
+    ],
+  };
+  return <ServiceExperience s={s} offering={offering} />;
+}
+
+function SpecialistSections({ sections }: { sections: NonNullable<Offering['editorial']>['sections'] }) {
+  return <>{sections.map(({ heading, paragraphs }) => <div key={heading}>
+    <h3>{heading}</h3>{paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+  </div>)}</>;
+}
+
+const specialtyAnchors = {
+  scope: 'offering-scope',
+  workflow: 'offering-workflow',
+  example: 'offering-example',
+  handoff: 'offering-handoff',
+  faq: 'offering-faq',
+};
+
+export function ServiceExperience({ s, offering }: { s: Service; offering?: Offering }) {
   const editorial = serviceEditorial[s.slug];
+  const offeringSections = offering?.editorial?.sections ?? [];
+  const offeringTitle = offering?.editorial?.heading ?? s.title;
+  const review = serviceReviews[s.slug];
+  const specialtyDepth = offering && review ? {
+    trigger: review.title,
+    example: offering.example,
+    fields: review.fields,
+    exception: offering.owner,
+    question: review.question,
+    answer: review.answer,
+    pilot: review.setup,
+    review: review.review,
+  } : undefined;
+  const relatedServices = offering
+    ? Object.entries(confirmedOfferings)
+        .filter(([slug, item]) => slug !== s.slug && item.group === offering.group)
+        .slice(0, 3)
+        .map(([slug, item]) => ({ slug, title: item.title, image: item.photo, alt: item.alt, description: item.deliverable }))
+    : d.services.filter(related => related.slug !== s.slug).slice(0, 3);
   const sections = [
     ['scope', 'Scope'],
     ['workflow', 'Workflow'],
@@ -120,9 +180,9 @@ export function ServiceExperience({ s }: { s: Service }) {
     <Wrap className="rx-detail">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
       <ServiceIntro
-        title={editorial?.[0] ?? s.title}
+        title={editorial?.[0] ?? offeringTitle}
         description={s.description}
-        directoryLink={<a className="nx-back" href="/services">← All services</a>}
+        directoryLink={<a className="nx-back" href={offering ? "/services#additional-services" : "/services"}>← All services</a>}
         image={<Photo src={s.image} alt={s.alt} priority />}
         actions={<>
           <Action>Discuss this service</Action>
@@ -132,18 +192,29 @@ export function ServiceExperience({ s }: { s: Service }) {
 
       <ServiceReadingLayout sections={sections}>
         <ServiceStage stage="scope" id="scope">
-          <div className="rx-context">
-            <p className="rx-context-intro">{s.intro}</p>
-            <p className="rx-audience"><strong>A good fit for</strong>{s.audience}</p>
-          </div>
-          <BriefHeading title="A clear assignment. A useful handoff." />
-          <div className="rx-assignment-grid">
-            <BriefList title="What we work on" items={s.work} />
-            <BriefList title="What you receive" items={s.outputs} />
-            <BriefList title="What to share first" items={s.inputs} />
-          </div>
+          {offering ? <>
+            <span id={specialtyAnchors.scope} className="growth-legacy-anchor" />
+            <BriefHeading title="A clear assignment. A useful handoff." />
+            <div className="rx-assignment-grid">
+              <div className="rx-brief-list"><SpecialistSections sections={offeringSections.slice(0, 2)} /></div>
+              <BriefList title="What you receive" items={s.outputs} />
+              <BriefList title="What to share first" items={['Bring a representative task, its approved source and the name of the reviewer.']} />
+            </div>
+          </> : <>
+            <div className="rx-context">
+              <p className="rx-context-intro">{s.intro}</p>
+              <p className="rx-audience"><strong>A good fit for</strong>{s.audience}</p>
+            </div>
+            <BriefHeading title="A clear assignment. A useful handoff." />
+            <div className="rx-assignment-grid">
+              <BriefList title="What we work on" items={s.work} />
+              <BriefList title="What you receive" items={s.outputs} />
+              <BriefList title="What to share first" items={s.inputs} />
+            </div>
+          </>}
         </ServiceStage>
         <ServiceStage stage="workflow" id="workflow">
+          {offering && <span id={specialtyAnchors.workflow} className="growth-legacy-anchor" />}
           <BriefHeading
             title="Make the work easy to follow."
             body="Set the standard together, inspect the first handoffs, and keep changes attached to the source record."
@@ -156,20 +227,34 @@ export function ServiceExperience({ s }: { s: Service }) {
             </div>
           </div>
         </ServiceStage>
-        <OperatingNotes slug={s.slug} className="growth-reading-example" />
+        {offering ? (
+          <section id="working-example" data-service-stage="example" className="growth-reading-example" aria-labelledby="working-example-title">
+            <span id={specialtyAnchors.example} className="growth-legacy-anchor" />
+            <h2 id="working-example-title">How a real exception reaches the right owner</h2>
+            <p>{offering.example}</p>
+            <SpecialistSections sections={offeringSections.slice(2)} />
+          </section>
+        ) : <OperatingNotes slug={s.slug} className="growth-reading-example" />}
         <ServiceStage stage="handoff" id="review-handoff" className="growth-reading-handoff">
+          {offering && <>
+            <span id={specialtyAnchors.handoff} className="growth-legacy-anchor" />
+            <h2>The handoff your team can review</h2>
+            <p>{offering.deliverable}</p>
+            <Action>Discuss your handoff</Action>
+          </>}
           {editorial && <>
             <h2>{editorial[1]}</h2>
             <p>{editorial[2]}</p>
             <Action>Discuss your handoff</Action>
           </>}
           <div className="rx-boundaries">
-            {editorial ? <h3>Decisions stay with your team.</h3> : <h2>Decisions stay with your team.</h2>}
+            {offering ? <h3>Who owns the decision</h3> : editorial ? <h3>Decisions stay with your team.</h3> : <h2>Decisions stay with your team.</h2>}
             <List items={s.boundaries} />
           </div>
         </ServiceStage>
         <ServiceReviewPacket slug={s.slug} />
         <ServiceStage stage="faq" className="rx-detail-faq" id="service-questions">
+          {offering && <span id={specialtyAnchors.faq} className="growth-legacy-anchor" />}
           <BriefHeading title="Before we begin." />
           <div>
             {s.faqs.map(({ question, answer }) => (
@@ -181,7 +266,11 @@ export function ServiceExperience({ s }: { s: Service }) {
             <ServiceReviewQuestion slug={s.slug} />
           </div>
         </ServiceStage>
-        <ServiceDepth slug={s.slug} />
+        <ServiceDepth
+          slug={s.slug}
+          entry={specialtyDepth}
+          scopingExample={offering && <ScopeExample id={offeringTitle} />}
+        />
         <section className="rx-use-cases">
           <BriefHeading title="In the working day." />
           <div className={`rx-example-list${s.scenarios.length === 1 ? ' rx-single-example' : ''}`}>
@@ -191,7 +280,7 @@ export function ServiceExperience({ s }: { s: Service }) {
         <section className="rx-related">
           <BriefHeading title="Connect the next piece." />
           <div>
-            {d.services.filter((related) => related.slug !== s.slug).slice(0, 3).map((related) => (
+            {relatedServices.map((related) => (
               <a key={related.slug} href={`/services/${related.slug}`}>
                 <img src={related.image} alt={related.alt} width="1100" height="735" loading="lazy" />
                 <span>

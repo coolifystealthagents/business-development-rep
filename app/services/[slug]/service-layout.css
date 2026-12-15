@@ -381,8 +381,9 @@ main .growth-reading-nav {
   width: 100%;
 }
 
-.growth-reading-content > section[id] {
-  scroll-margin-top: 1rem;
+.growth-reading-content > section[id],
+.growth-legacy-anchor {
+  scroll-margin-top: 7.5rem;
 }
 
 .growth-reading-content > .confirmed-band {
@@ -535,21 +536,6 @@ main .growth-reading-content > :is(.confirmed-faq, .rx-detail-faq) {
   }
 }
 
-@media (max-width: 800px) {
-  .growth-reading-content > section[id] {
-    scroll-margin-top: 3.5rem;
-  }
-}
-
-/* Original and specialist services both use the Market Research layout. */
-.confirmed-offering.growth-service-page {
-  width: 100%;
-}
-
-.growth-service-page > .growth-reading-layout {
-  width: min(91%, 1360px);
-}
-
 [data-unified-service-intro] .nx-photo {
   position: relative;
 }
@@ -641,6 +627,10 @@ main .growth-reading-content > [data-service-stage="workflow"] {
   line-height: 1.65;
 }
 
+.growth-review-check p + p {
+  margin-block-start: .85rem;
+}
+
 .growth-review-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -679,4 +669,8 @@ main .growth-reading-content > [data-service-stage="workflow"] {
     border-inline-start: 0;
     border-block-start: 1px solid var(--growth-rule);
   }
+}
+
+.growth-legacy-anchor {
+  display: block;
 }

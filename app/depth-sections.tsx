@@ -1,6 +1,17 @@
 import content from './depth-content.json';
 import d from './refresh-data.json';
-const entries=content.services as Record<string,{trigger:string;example:string;fields:string[];exception:string;question:string;answer:string;pilot:string;review:string}>;
+import type { ReactNode } from 'react';
+type DepthEntry = {
+  trigger: string;
+  example: string;
+  fields: string[];
+  exception: string;
+  question: string;
+  answer: string;
+  pilot: string;
+  review: string;
+};
+const entries = content.services as Record<string, DepthEntry>;
 function Header({label,title,body}:{label:string;title:string;body?:string}){return <div className="dx-heading"><p className="nx-label">{label}</p><h2>{title}</h2>{body&&<p className="dx-intro">{body}</p>}</div>}
 export function HomeDepth(){return <>
 <section className={'dx-narrative dx-'+d.theme}><div className="nx-wrap"><Header label={d.theme==='growth'?'From signal to conversation':d.theme==='success'?'Across the customer relationship':'Around your learning program'} title={content.heading} body={content.intro}/><div className="dx-chapters">{content.chapters.map(([title,body,slug])=><article key={title}><h3>{title}</h3><div><p>{body}</p><a className="nx-text-link" href={'/services/'+slug}>Explore this work ↗</a></div></article>)}</div></div></section>
@@ -10,8 +21,10 @@ export function ServiceDirectoryDepth(){return <>
 <section className={'dx-bundles dx-'+d.theme}><div className="nx-wrap"><Header label="Connect related responsibilities" title={d.theme==='growth'?'Build around the opportunity, not a job title.':d.theme==='success'?'Choose support for the customer moment.':'Start with the part of the program that needs support.'} body="These are examples of responsibilities that can work together. Begin with the work you need, then agree on priorities, capacity, and review ownership during your consultation."/><div className="dx-bundle-list">{content.bundles.map(([title,body,indexes])=><article key={String(title)}><h3>{String(title)}</h3><p>{String(body)}</p><div className="dx-bundle-links">{(indexes as number[]).map(i=><a key={d.services[i].slug} href={'/services/'+d.services[i].slug}>{d.services[i].title}<span aria-hidden="true">↗</span></a>)}</div></article>)}</div></div></section>
 <section className={'dx-directory-guide nx-wrap dx-'+d.theme}><Header label="Compare the handoffs" title={d.theme==='growth'?'Know what comes back to your team.':d.theme==='success'?'The useful detail behind each service.':'Find the right administrative starting point.'} body="Each service has its own working brief. Use this guide to compare the focus and a typical part of the handoff, then open the service for preparation, quality checks, and an example."/><div className="dx-comparison">{d.services.map(s=><article key={s.slug}><h3><a href={'/services/'+s.slug}>{s.title} <span aria-hidden="true">↗</span></a></h3><p>{s.description}</p><p><strong>In the handoff</strong>{entries[s.slug].fields[0]}; {entries[s.slug].fields[2].toLowerCase()}.</p></article>)}</div><div className="dx-review-start"><h3>Agree on the standard before expanding the role.</h3><div>{content.review.map(x=><p key={x}>{x}</p>)}</div></div></section>
 </>}
-export function ServiceDepth({slug}:{slug:string}){const x=entries[slug];return <>
-<section className={'dx-service-example dx-'+d.theme}><div className="nx-wrap"><Header label="A closer look at the work" title={x.trigger}/><div className="dx-example-layout"><div><p>{x.example}</p><p className="dx-example-note">Illustrative workflow, not a claim about a particular client or outcome. Your brief defines the actual scope.</p></div><div className="dx-document"><p className="dx-document-label">A sample handoff includes</p><ul>{x.fields.map(f=><li key={f}>{f}</li>)}</ul></div></div></div></section>
+export function ServiceDepth({ slug, entry = entries[slug], scopingExample }: { slug: string; entry?: DepthEntry; scopingExample?: ReactNode }) {
+const x = entry;
+return <>
+<section className={'dx-service-example dx-'+d.theme}><div className="nx-wrap"><Header label="A closer look at the work" title={x.trigger}/><div className="dx-example-layout"><div><p>{x.example}</p><p className="dx-example-note">Illustrative workflow, not a claim about a particular client or outcome. Your brief defines the actual scope.</p></div><div className="dx-document"><p className="dx-document-label">A sample handoff includes</p><ul>{x.fields.map(f=><li key={f}>{f}</li>)}</ul></div></div>{scopingExample}</div></section>
 <section className={'dx-pilot nx-wrap dx-'+d.theme}><Header label="Putting the role into practice" title="Start with a focused assignment."/><div><p>{x.pilot}</p><aside><h3>What to inspect together</h3><p>{x.review}</p></aside></div></section>
 <section className={'dx-exceptions nx-wrap dx-'+d.theme}><div><h2>What needs a closer review?</h2><p>{x.exception}</p></div><div><h3>{x.question}</h3><p>{x.answer}</p></div></section>
 </>}
