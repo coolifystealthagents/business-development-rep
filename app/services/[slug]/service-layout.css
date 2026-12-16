@@ -674,3 +674,14 @@ main .growth-reading-content > [data-service-stage="workflow"] {
 .growth-legacy-anchor {
   display: block;
 }
+
+.rx-detail .growth-reading-example > p,
+.rx-detail .growth-reading-example > div > p,
+.rx-detail .growth-reading-handoff > p { max-width: 66ch; }
+.rx-detail .growth-reading-example > div + div { margin-top: 1.35rem; }
+.rx-detail .rx-assignment-grid:has(> :nth-child(2):last-child) {
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+}
+@media (max-width: 760px) {
+  .rx-detail .rx-assignment-grid:has(> :nth-child(2):last-child) { grid-template-columns: minmax(0, 1fr); }
+}

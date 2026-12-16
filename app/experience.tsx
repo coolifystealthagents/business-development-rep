@@ -1,8 +1,7 @@
-import { reviews as serviceReviews, ServiceReviewPacket, ServiceReviewQuestion } from './services/service-review-packet';
+import { ServiceReviewPacket, ServiceReviewQuestion } from './services/service-review-packet';
 import { ServiceIntro, ServiceReadingLayout, ServiceStage } from './services/service-reading-layout';
 import { OperatingNotes } from "./services/OperatingNotes";
 import { ConfirmedDirectory, confirmedOfferings, type Offering } from './services/confirmed-offerings';
-import ScopeExample from './services/ScopeExample';
 import { serviceEditorial } from './services/editorial';
 import './services/service-directory.css';
 import {HomeDepth,ServiceDirectoryDepth,ServiceDepth} from './depth-sections';
@@ -141,17 +140,6 @@ export function ServiceExperience({ s, offering }: { s: Service; offering?: Offe
   const editorial = serviceEditorial[s.slug];
   const offeringSections = offering?.editorial?.sections ?? [];
   const offeringTitle = offering?.editorial?.heading ?? s.title;
-  const review = serviceReviews[s.slug];
-  const specialtyDepth = offering && review ? {
-    trigger: review.title,
-    example: offering.example,
-    fields: review.fields,
-    exception: offering.owner,
-    question: review.question,
-    answer: review.answer,
-    pilot: review.setup,
-    review: review.review,
-  } : undefined;
   const relatedServices = offering
     ? Object.entries(confirmedOfferings)
         .filter(([slug, item]) => slug !== s.slug && item.group === offering.group)
@@ -198,7 +186,6 @@ export function ServiceExperience({ s, offering }: { s: Service; offering?: Offe
             <div className="rx-assignment-grid">
               <div className="rx-brief-list"><SpecialistSections sections={offeringSections.slice(0, 2)} /></div>
               <BriefList title="What you receive" items={s.outputs} />
-              <BriefList title="What to share first" items={['Bring a representative task, its approved source and the name of the reviewer.']} />
             </div>
           </> : <>
             <div className="rx-context">
@@ -215,10 +202,7 @@ export function ServiceExperience({ s, offering }: { s: Service; offering?: Offe
         </ServiceStage>
         <ServiceStage stage="workflow" id="workflow">
           {offering && <span id={specialtyAnchors.workflow} className="growth-legacy-anchor" />}
-          <BriefHeading
-            title="Make the work easy to follow."
-            body="Set the standard together, inspect the first handoffs, and keep changes attached to the source record."
-          />
+          <BriefHeading title="Workflow and quality checks" />
           <div className="rx-review-grid">
             <BriefList title="How we check the work" items={s.controls} />
             <div className="rx-brief-list">
@@ -240,12 +224,10 @@ export function ServiceExperience({ s, offering }: { s: Service; offering?: Offe
             <span id={specialtyAnchors.handoff} className="growth-legacy-anchor" />
             <h2>The handoff your team can review</h2>
             <p>{offering.deliverable}</p>
-            <Action>Discuss your handoff</Action>
           </>}
           {editorial && <>
             <h2>{editorial[1]}</h2>
             <p>{editorial[2]}</p>
-            <Action>Discuss your handoff</Action>
           </>}
           <div className="rx-boundaries">
             {offering ? <h3>Who owns the decision</h3> : editorial ? <h3>Decisions stay with your team.</h3> : <h2>Decisions stay with your team.</h2>}
@@ -266,17 +248,13 @@ export function ServiceExperience({ s, offering }: { s: Service; offering?: Offe
             <ServiceReviewQuestion slug={s.slug} />
           </div>
         </ServiceStage>
-        <ServiceDepth
-          slug={s.slug}
-          entry={specialtyDepth}
-          scopingExample={offering && <ScopeExample id={offeringTitle} />}
-        />
-        <section className="rx-use-cases">
+        {!offering && <ServiceDepth slug={s.slug} />}
+        {!offering && <section className="rx-use-cases">
           <BriefHeading title="In the working day." />
           <div className={`rx-example-list${s.scenarios.length === 1 ? ' rx-single-example' : ''}`}>
             {s.scenarios.map((scenario) => <p key={scenario}>{scenario}</p>)}
           </div>
-        </section>
+        </section>}
         <section className="rx-related">
           <BriefHeading title="Connect the next piece." />
           <div>
