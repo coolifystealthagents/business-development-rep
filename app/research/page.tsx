@@ -1,4 +1,6 @@
 import type {Metadata} from 'next';
 import {LibraryExperience} from '../experience';
 export const metadata:Metadata={title:"Research",description:"Turn scattered market signals into a focused next conversation. Dedicated business development support for the research, account context, and follow-through behind your growth.",alternates:{canonical:"/research"}};
-export default function Page(){return <LibraryExperience kind="research"/>}
+function OriginalResearchList(){return <LibraryExperience kind="research"/>}
+
+export default function ResearchWithStudy(){return <><div dangerouslySetInnerHTML={{__html:"<div style=\"margin:32px auto;max-width:1080px;padding:0 5%\"><a href=\"/research/sales-conversation-preparation\" style=\"display:flex;align-items:center;flex-wrap:wrap;gap:24px;color:rgb(39, 23, 68);padding:20px;background:white;border:1px solid #d6dce0;text-decoration:none\"><img src=\"/rs-data/sales-conversation-preparation.webp\" alt=\"\" width=\"1200\" height=\"630\" style=\"width:min(100%,300px);height:auto;margin:0\"><span style=\"flex:1 1 240px;display:grid;gap:10px\"><b style=\"font-size:12px;line-height:1.4;letter-spacing:.1em\">DECEMBER 2026 &nbsp; / &nbsp; RESEARCH</b><strong style=\"font-family:NicheDisplay, Arial, sans-serif;font-size:clamp(22px,3vw,32px);line-height:1.22\">Sales call preparation: What 12 Job Ads Say</strong><span>Read the study &rarr;</span></span></a></div>"}}/><OriginalResearchList /></>}
