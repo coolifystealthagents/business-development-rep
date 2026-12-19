@@ -24,3 +24,37 @@ html, body { overflow-x: clip !important; }
 [data-site-footer] .site-footer-brand-link { display:inline-flex; align-items:center; gap:12px; max-width:100%; }
 [data-site-footer] .site-footer-brand-icon { width:36px; height:36px; flex:none; object-fit:contain; }
 [data-site-footer] .site-footer-wordmark { width:176px; height:auto; padding:8px; background:#fff; border-radius:6px; object-fit:contain; }
+
+/* 2026-12-18 owner article layout */
+.article-page .owner-split-hero{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,40%);gap:clamp(1.5rem,3vw,2.75rem);align-items:center;padding:2.5rem clamp(1rem,4vw,3.5rem) 2rem}
+.article-page .owner-split-hero .article-hero-copy{min-width:0}
+.article-page .owner-split-hero .article-thumbnail{width:100%;max-width:520px;height:auto;aspect-ratio:16/9;object-fit:cover;margin-top:0;justify-self:end;border-radius:16px;border:1px solid #ffffff29}
+@media(max-width:900px){.article-page .owner-split-hero{grid-template-columns:1fr;padding-top:2rem}.article-page .owner-split-hero .article-thumbnail{max-width:none;width:100%;justify-self:stretch}}
+.article-page .article-layout .sidebar{height:calc(100dvh - var(--header-h) - 18px);max-height:none;overflow-y:auto;overscroll-behavior:contain;top:calc(var(--header-h) + 18px);padding:1.1rem 1.25rem;border:1px solid #ffffff26;border-radius:12px;background:#171326}
+.article-page .article-layout .sidebar .toc-card{background:#fff;color:#151222;border:1px solid #d8d3e5;border-radius:10px;padding:.85rem .95rem;margin-bottom:1rem}
+.article-page .toc-card .desktop-toc{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.article-page .toc-card .desktop-toc strong{color:#4c1d95}
+.article-page .toc-card .desktop-toc a{color:#1e1b2e!important;font-weight:600}
+.article-page .toc-card .desktop-toc a:hover,.article-page .toc-card .desktop-toc a[aria-current="location"]{color:#5b21b6!important}
+.article-page .article-layout .sidebar nav,.article-page .article-layout .sidebar ol,.article-page .article-layout .sidebar ul{max-height:none;overflow:visible}
+.article-page .sidebar-cta{background:#211b34;border:1px solid #ffffff1f;border-radius:10px;padding:.9rem 1rem}
+.article-page .sidebar-cta h3{font-size:1.15rem;margin:.2rem 0 .45rem}
+.article-page .sidebar-cta p{font-size:.82rem;line-height:1.45;margin:.35rem 0}
+.article-page .sidebar-cta .button{width:100%;min-height:44px;padding:.75rem 1rem;background:#d8ff8e;color:#151222;border-color:#d8ff8e;text-decoration:none}
+.article-page .article-table-wrap{width:100%;max-width:100%;overflow:visible;margin:1.25rem 0}
+.article-page .prose table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:.8rem;line-height:1.45}
+.article-page .prose th,.article-page .prose td{border:1px solid #ffffff30;padding:.5rem .45rem;vertical-align:top;text-align:left;white-space:normal;overflow-wrap:anywhere;word-break:break-word}
+.article-page .prose th{background:#1d1830;color:#fff}
+.article-page .prose td a,.article-page .prose th a{overflow-wrap:anywhere;word-break:break-all}
+.article-page .prose h2{margin-top:2.6rem}
+.article-page .prose h3{margin-top:1.8rem}
+.article-page .prose p{margin:0 0 1.15rem}
+.article-page .prose ul{margin:.4rem 0 1.25rem;padding-left:1.35rem}
+.article-page .prose li{margin:.4rem 0}
+.article-page .owner-sheet-banner{margin:1.6rem 0;width:100%}
+.article-page .article-banner-panel{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;padding:1.2rem 1.35rem;background:#0f1630;color:#fff;border:1px solid #ffffff24;border-radius:12px}
+.article-page .article-banner-panel .banner-eyebrow{display:block;text-transform:uppercase;letter-spacing:.14em;font-size:.7rem;font-weight:800;color:#facc15;margin-bottom:.35rem}
+.article-page .article-banner-panel h3{font-size:1.25rem;line-height:1.25;margin:.1rem 0 .2rem;color:#fff;flex:1}
+.article-page .article-banner-panel .owner-sheet-banner-button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.75rem 1.15rem;background:#facc15;color:#111827;border:1px solid #facc15;border-radius:999px;font-weight:800;font-size:.9rem;text-decoration:none;white-space:nowrap;flex:0 0 auto}
+@media(max-width:900px){.article-page .article-banner-panel{flex-direction:column;align-items:flex-start}.article-page .article-banner-panel .owner-sheet-banner-button{width:100%}}
+@media(max-width:900px){.article-page .article-layout .sidebar{display:none}}

@@ -1,5 +1,6 @@
 import { site } from './site';
 import type { BlogPost, ResearchPost } from './types';
+import { december18BlogPosts } from './december18BlogPosts';
 import { november12BlogPosts } from './november12BlogPosts';
 import { november21BlogPosts } from './november21BlogPosts';
 import { november22BlogPosts } from './november22BlogPosts';
@@ -57,6 +58,7 @@ import { october25BlogBatch } from './october25Blog';
 import { october25ResearchBatch } from './october25Research';
 
 export const blogPosts: BlogPost[] = [
+  ...december18BlogPosts,
   ...november12BlogPosts,
   ...november21BlogPosts,
   ...november24BlogPosts,

@@ -504,7 +504,16 @@
       "position": "50% 50%"
     }
   ],
-  "blog": [],
+  "blog": [
+    {
+      "slug": "top-business-development-software-companies",
+      "title": "Top 25 Business Development Software Companies",
+      "description": "Compare 25 providers for business development software companies, with service scope, buyer fit, and a checklist for choosing the right support.",
+      "category": "Business development",
+      "date": "2026-12-18",
+      "image": "/images/blog/top-business-development-software-companies.webp"
+    }
+  ],
   "research": [],
   "photos": {
     "home": {
