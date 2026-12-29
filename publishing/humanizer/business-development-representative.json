@@ -1,0 +1,29 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/business-development-representative.before.md",
+  "before_sha256": "c8357d273d93253c9b73b56181ed07f73a2e2d7972a155dbcca61464f1da6588",
+  "audit_path": "publishing/humanizer/business-development-representative.audit.md",
+  "final_sha256": "614449389cbccf224d01c48a94cbda6a585feff8519e478fade90cb00846e8d4",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Business Development Representative",
+    "What is a Business Development Representative (BDR)?",
+    "Key Responsibilities and Skills",
+    "How BDRs Fit into the Sales Process",
+    "Common Challenges Faced by BDRs",
+    "Career Path and Growth Opportunities",
+    "Tips for Success as a BDR",
+    "FAQ",
+    "How does a BDR differ from a sales representative?",
+    "What skills are essential for a successful BDR?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
