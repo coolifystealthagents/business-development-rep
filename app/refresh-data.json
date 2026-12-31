@@ -506,6 +506,14 @@
   ],
   "blog": [
     {
+      "slug": "what-is-prospecting-in-sales",
+      "title": "What is Prospecting in Sales",
+      "description": "An introductory guide explaining what sales prospecting is, its importance, techniques, challenges, and how to measure its effectiveness.",
+      "category": "Business development",
+      "date": "2026-12-30",
+      "image": "/images/blog/what-is-prospecting-in-sales.webp"
+    },
+    {
       "slug": "business-development-representative",
       "title": "Business Development Representative",
       "description": "Explore business development representative with practical steps, examples, and checks for deciding how to apply it to your workflow.",
